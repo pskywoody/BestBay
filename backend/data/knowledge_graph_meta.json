@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "generated_by": "phase1.3.0-A migration",
+  "description": "Knowledge Graph v2 溯源元数据。记录由 AI 升级脚本（而非人类专家）生成的边，供 Goal Engine ROI 计算区分「专家知识」与「AI 生成边」，避免把 AI 播种边误当成专家事实。WARNING: 这些边在 validate_graph() 中会被正常计数（transfer/unlock links），但其 provenance 标记为 generated，不应被当作权威专家依赖。",
+  "schema": {
+    "generated_edges[]": {
+      "tp": "下游节点（其 requires 被 AI 补充）",
+      "requires": "AI 补充的前置依赖目标",
+      "reason": "生成原因，固定为 remove_orphan",
+      "generated_by": "生成工具/阶段标识",
+      "confidence": "置信度（0-1）；seed 边为非专家启发式，固定 0.6"
+    }
+  },
+  "generated_edges": [
+    {"tp": "TP029", "requires": "TP009", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP030", "requires": "TP002", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP031", "requires": "TP001", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP032", "requires": "TP001", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP033", "requires": "TP001", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP034", "requires": "TP005", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP035", "requires": "TP005", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP036", "requires": "TP005", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP037", "requires": "TP010", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP038", "requires": "TP009", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP039", "requires": "TP010", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6},
+    {"tp": "TP040", "requires": "TP009", "reason": "remove_orphan", "generated_by": "phase1.3.0-A migration", "confidence": 0.6}
+  ]
+}

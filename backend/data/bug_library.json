@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "bugs": [
+    {
+      "bug_id": "BUG_SYN_001",
+      "name": "非谓语误用",
+      "tp_ids": ["TP005", "TP034", "TP035", "TP036"],
+      "error_type": "rule_missing",
+      "symptoms": [
+        "该用非谓语（doing/to do/done）时误用谓语动词",
+        "现在分词/过去分词/不定式混淆",
+        "句中已存在谓语仍叠加第二个谓语"
+      ],
+      "related_bugs": [],
+      "teaching_hint": "先判定句中是否已有谓语动词；非谓语作状语/定语/补语时不得再加主语。"
+    },
+    {
+      "bug_id": "BUG_SYN_002",
+      "name": "定语从句关系词误用",
+      "tp_ids": ["TP009", "TP038"],
+      "error_type": "concept_confusion",
+      "symptoms": [
+        "that / which / who / whom / whose 选择错误",
+        "非限制性定语从句误用 that",
+        "先行词指人/指物混淆"
+      ],
+      "related_bugs": ["BUG_SYN_001"],
+      "teaching_hint": "看先行词指人还是指物、在从句中作何成分；逗号后一般不用 that。"
+    },
+    {
+      "bug_id": "BUG_SYN_003",
+      "name": "时态与主谓一致错误",
+      "tp_ids": ["TP003", "TP004", "TP006"],
+      "error_type": "rule_missing",
+      "symptoms": [
+        "上下文时态不统一",
+        "第三人称单数遗漏 -s",
+        "被动语态 be + done 结构残缺"
+      ],
+      "related_bugs": ["BUG_SYN_001"],
+      "teaching_hint": "先抓时间状语与上下文语境定时态，再按主语单复数调整 be 动词/动词形式。"
+    }
+  ]
+}

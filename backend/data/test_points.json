@@ -1,0 +1,366 @@
+{
+  "version": "1.0",
+  "source": "generated_from_knowledge_graph.json",
+  "test_points": [
+    {
+      "test_point_id": "TP_TEST_001",
+      "tp_id": "TP001",
+      "name": "五大句型",
+      "layer": 0,
+      "score_weight": 3.0,
+      "focus": "针对「五大句型」设计诊断题，验证主谓/主谓宾/主系表/主谓宾宾/主谓宾补",
+      "sample_prompt": "请完成一道关于「五大句型」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_002",
+      "tp_id": "TP002",
+      "name": "谓语识别",
+      "layer": 0,
+      "score_weight": 3.5,
+      "focus": "针对「谓语识别」设计诊断题，验证区分谓语动词与非谓语",
+      "sample_prompt": "请完成一道关于「谓语识别」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_003",
+      "tp_id": "TP003",
+      "name": "主谓一致",
+      "layer": 0,
+      "score_weight": 2.5,
+      "focus": "针对「主谓一致」设计诊断题，验证主语与谓语在数上保持一致",
+      "sample_prompt": "请完成一道关于「主谓一致」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_004",
+      "tp_id": "TP004",
+      "name": "时态基础",
+      "layer": 0,
+      "score_weight": 3.0,
+      "focus": "针对「时态基础」设计诊断题，验证一般/现在/过去/将来时",
+      "sample_prompt": "请完成一道关于「时态基础」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_005",
+      "tp_id": "TP005",
+      "name": "非谓语",
+      "layer": 1,
+      "score_weight": 3.5,
+      "focus": "针对「非谓语」设计诊断题，验证doing/to do/done 用法",
+      "sample_prompt": "请完成一道关于「非谓语」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_006",
+      "tp_id": "TP006",
+      "name": "被动语态",
+      "layer": 1,
+      "score_weight": 2.5,
+      "focus": "针对「被动语态」设计诊断题，验证be + done 结构与用法",
+      "sample_prompt": "请完成一道关于「被动语态」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_007",
+      "tp_id": "TP007",
+      "name": "情态动词",
+      "layer": 1,
+      "score_weight": 2.0,
+      "focus": "针对「情态动词」设计诊断题，验证can/must/should/may 等",
+      "sample_prompt": "请完成一道关于「情态动词」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_008",
+      "tp_id": "TP008",
+      "name": "虚拟语气",
+      "layer": 1,
+      "score_weight": 1.5,
+      "focus": "针对「虚拟语气」设计诊断题，验证if 条件句虚拟",
+      "sample_prompt": "请完成一道关于「虚拟语气」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_009",
+      "tp_id": "TP009",
+      "name": "定语从句",
+      "layer": 2,
+      "score_weight": 3.0,
+      "focus": "针对「定语从句」设计诊断题，验证which/that/who/whom/whose",
+      "sample_prompt": "请完成一道关于「定语从句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_010",
+      "tp_id": "TP010",
+      "name": "名词性从句",
+      "layer": 2,
+      "score_weight": 2.5,
+      "focus": "针对「名词性从句」设计诊断题，验证that/what/if/whether 引导",
+      "sample_prompt": "请完成一道关于「名词性从句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_011",
+      "tp_id": "TP011",
+      "name": "状语从句",
+      "layer": 2,
+      "score_weight": 2.5,
+      "focus": "针对「状语从句」设计诊断题，验证when/while/although/because",
+      "sample_prompt": "请完成一道关于「状语从句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_012",
+      "tp_id": "TP012",
+      "name": "插入结构",
+      "layer": 2,
+      "score_weight": 2.0,
+      "focus": "针对「插入结构」设计诊断题，验证插入语/同位语/省略句",
+      "sample_prompt": "请完成一道关于「插入结构」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_013",
+      "tp_id": "TP013",
+      "name": "长难句切分",
+      "layer": 3,
+      "score_weight": 3.5,
+      "focus": "针对「长难句切分」设计诊断题，验证主干提取+修饰剥离",
+      "sample_prompt": "请完成一道关于「长难句切分」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_014",
+      "tp_id": "TP014",
+      "name": "指代关系",
+      "layer": 3,
+      "score_weight": 2.5,
+      "focus": "针对「指代关系」设计诊断题，验证代词/定语从句指代判断",
+      "sample_prompt": "请完成一道关于「指代关系」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_015",
+      "tp_id": "TP015",
+      "name": "逻辑关系",
+      "layer": 3,
+      "score_weight": 3.0,
+      "focus": "针对「逻辑关系」设计诊断题，验证因果/转折/并列/递进",
+      "sample_prompt": "请完成一道关于「逻辑关系」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_016",
+      "tp_id": "TP016",
+      "name": "信息压缩",
+      "layer": 3,
+      "score_weight": 2.0,
+      "focus": "针对「信息压缩」设计诊断题，验证主旨概括/段落大意",
+      "sample_prompt": "请完成一道关于「信息压缩」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_017",
+      "tp_id": "TP017",
+      "name": "词性转换",
+      "layer": 4,
+      "score_weight": 2.5,
+      "focus": "针对「词性转换」设计诊断题，验证形容词↔副词↔名词",
+      "sample_prompt": "请完成一道关于「词性转换」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_018",
+      "tp_id": "TP018",
+      "name": "固定搭配",
+      "layer": 4,
+      "score_weight": 3.0,
+      "focus": "针对「固定搭配」设计诊断题，验证动词/介词/形容词固定短语",
+      "sample_prompt": "请完成一道关于「固定搭配」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_019",
+      "tp_id": "TP019",
+      "name": "近义辨析",
+      "layer": 4,
+      "score_weight": 3.0,
+      "focus": "针对「近义辨析」设计诊断题，验证affect/effect 等高频混淆对",
+      "sample_prompt": "请完成一道关于「近义辨析」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_020",
+      "tp_id": "TP020",
+      "name": "语境推断",
+      "layer": 4,
+      "score_weight": 3.5,
+      "focus": "针对「语境推断」设计诊断题，验证根据上下文猜词/判断含义",
+      "sample_prompt": "请完成一道关于「语境推断」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_021",
+      "tp_id": "TP021",
+      "name": "高级句型",
+      "layer": 5,
+      "score_weight": 3.5,
+      "focus": "针对「高级句型」设计诊断题，验证倒装/强调/虚拟在写作中的应用",
+      "sample_prompt": "请完成一道关于「高级句型」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_022",
+      "tp_id": "TP022",
+      "name": "非谓语写作",
+      "layer": 5,
+      "score_weight": 3.0,
+      "focus": "针对「非谓语写作」设计诊断题，验证非谓语作状语/定语在写作中",
+      "sample_prompt": "请完成一道关于「非谓语写作」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_023",
+      "tp_id": "TP023",
+      "name": "从句写作",
+      "layer": 5,
+      "score_weight": 3.0,
+      "focus": "针对「从句写作」设计诊断题，验证定语/状语从句在写作中",
+      "sample_prompt": "请完成一道关于「从句写作」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_024",
+      "tp_id": "TP024",
+      "name": "连接词",
+      "layer": 5,
+      "score_weight": 2.0,
+      "focus": "针对「连接词」设计诊断题，验证however/therefore/furthermore",
+      "sample_prompt": "请完成一道关于「连接词」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_025",
+      "tp_id": "TP025",
+      "name": "完形逻辑",
+      "layer": 6,
+      "score_weight": 3.5,
+      "focus": "针对「完形逻辑」设计诊断题，验证上下文逻辑 + 词义匹配",
+      "sample_prompt": "请完成一道关于「完形逻辑」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_026",
+      "tp_id": "TP026",
+      "name": "阅读定位",
+      "layer": 6,
+      "score_weight": 3.0,
+      "focus": "针对「阅读定位」设计诊断题，验证快速定位关键信息",
+      "sample_prompt": "请完成一道关于「阅读定位」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_027",
+      "tp_id": "TP027",
+      "name": "七选五",
+      "layer": 6,
+      "score_weight": 2.0,
+      "focus": "针对「七选五」设计诊断题，验证句间衔接+段落匹配",
+      "sample_prompt": "请完成一道关于「七选五」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_028",
+      "tp_id": "TP028",
+      "name": "语法填空预测",
+      "layer": 6,
+      "score_weight": 2.5,
+      "focus": "针对「语法填空预测」设计诊断题，验证考点预判与填词策略",
+      "sample_prompt": "请完成一道关于「语法填空预测」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_029",
+      "tp_id": "TP029",
+      "name": "强调句",
+      "layer": 1,
+      "score_weight": 1.5,
+      "focus": "针对「强调句」设计诊断题，验证It is...that 结构",
+      "sample_prompt": "请完成一道关于「强调句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_030",
+      "tp_id": "TP030",
+      "name": "倒装句",
+      "layer": 1,
+      "score_weight": 1.5,
+      "focus": "针对「倒装句」设计诊断题，验证否定词前置倒装/完全倒装",
+      "sample_prompt": "请完成一道关于「倒装句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_031",
+      "tp_id": "TP031",
+      "name": "感叹句",
+      "layer": 0,
+      "score_weight": 1.0,
+      "focus": "针对「感叹句」设计诊断题，验证What/How 引导",
+      "sample_prompt": "请完成一道关于「感叹句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_032",
+      "tp_id": "TP032",
+      "name": "反意疑问句",
+      "layer": 0,
+      "score_weight": 1.0,
+      "focus": "针对「反意疑问句」设计诊断题，验证前肯后否/前否后肯",
+      "sample_prompt": "请完成一道关于「反意疑问句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_033",
+      "tp_id": "TP033",
+      "name": "祈使句",
+      "layer": 0,
+      "score_weight": 1.0,
+      "focus": "针对「祈使句」设计诊断题，验证命令/请求/建议",
+      "sample_prompt": "请完成一道关于「祈使句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_034",
+      "tp_id": "TP034",
+      "name": "分词短语",
+      "layer": 1,
+      "score_weight": 2.5,
+      "focus": "针对「分词短语」设计诊断题，验证现在分词/过去分词作状语",
+      "sample_prompt": "请完成一道关于「分词短语」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_035",
+      "tp_id": "TP035",
+      "name": "不定式短语",
+      "layer": 1,
+      "score_weight": 2.5,
+      "focus": "针对「不定式短语」设计诊断题，验证to do 作目的/结果/原因",
+      "sample_prompt": "请完成一道关于「不定式短语」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_036",
+      "tp_id": "TP036",
+      "name": "动名词短语",
+      "layer": 1,
+      "score_weight": 2.0,
+      "focus": "针对「动名词短语」设计诊断题，验证doing 作主语/宾语",
+      "sample_prompt": "请完成一道关于「动名词短语」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_037",
+      "tp_id": "TP037",
+      "name": "同位语从句",
+      "layer": 2,
+      "score_weight": 2.0,
+      "focus": "针对「同位语从句」设计诊断题，验证that 引导的名词性从句",
+      "sample_prompt": "请完成一道关于「同位语从句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_038",
+      "tp_id": "TP038",
+      "name": "非限制性定语从句",
+      "layer": 2,
+      "score_weight": 2.0,
+      "focus": "针对「非限制性定语从句」设计诊断题，验证逗号分隔, 补充信息",
+      "sample_prompt": "请完成一道关于「非限制性定语从句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_039",
+      "tp_id": "TP039",
+      "name": "省略句",
+      "layer": 2,
+      "score_weight": 1.5,
+      "focus": "针对「省略句」设计诊断题，验证状语从句省略/谓语省略",
+      "sample_prompt": "请完成一道关于「省略句」的语法/运用题，并说明判断依据。"
+    },
+    {
+      "test_point_id": "TP_TEST_040",
+      "tp_id": "TP040",
+      "name": "分隔结构",
+      "layer": 2,
+      "score_weight": 2.0,
+      "focus": "针对「分隔结构」设计诊断题，验证主谓分离/宾语后置",
+      "sample_prompt": "请完成一道关于「分隔结构」的语法/运用题，并说明判断依据。"
+    }
+  ]
+}

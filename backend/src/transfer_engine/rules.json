@@ -1,0 +1,5 @@
+{
+  "version": "0.1",
+  "note": "Track B 车道：知识迁移规则。仅追加，不得影响 Track A 读取的 knowledge_graph 结构。",
+  "transfer_rules": []
+}

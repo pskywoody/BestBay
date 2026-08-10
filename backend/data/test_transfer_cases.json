@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "engine": "transfer_engine",
+    "version": "1.0",
+    "knowledge_id": "TP005",
+    "description": "3 个合成跨域迁移用例（语法→阅读），用于验证 Transfer 决策矩阵（用户 B3）。",
+    "formula": "T = 0.5*Accuracy + 0.3*Speed + 0.2*Stability",
+    "decision_matrix": {
+      "source_mastery < 0.5": "repair_foundation",
+      "source_mastery >= 0.5 AND transfer_score < 0.5": "enter_reading_lab",
+      "source_mastery >= 0.5 AND transfer_score >= 0.8": "advance",
+      "otherwise": "continue_target_training"
+    }
+  },
+  "cases": [
+    {
+      "id": "case_1",
+      "knowledge_id": "TP005",
+      "source_domain": "grammar",
+      "target_domain": "reading",
+      "source_mastery": 0.9,
+      "transfer_score": 0.3,
+      "expected_level": "weak_transfer",
+      "expected_action": "enter_reading_lab",
+      "note": "语法已掌握但阅读迁移弱 → 停止刷语法，进入 Reading Lab"
+    },
+    {
+      "id": "case_2",
+      "knowledge_id": "TP005",
+      "source_domain": "grammar",
+      "target_domain": "reading",
+      "source_mastery": 0.4,
+      "transfer_score": 0.2,
+      "expected_level": "low_mastery",
+      "expected_action": "repair_foundation",
+      "note": "语法基础本身薄弱 → 先补基础，不谈迁移"
+    },
+    {
+      "id": "case_3",
+      "knowledge_id": "TP005",
+      "source_domain": "grammar",
+      "target_domain": "reading",
+      "source_mastery": 0.9,
+      "transfer_score": 0.85,
+      "expected_level": "strong_transfer",
+      "expected_action": "advance",
+      "note": "语法与阅读迁移均强 → 同域进阶"
+    }
+  ]
+}

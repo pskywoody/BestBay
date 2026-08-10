@@ -21,6 +21,7 @@ from pydantic import BaseModel, Field, ConfigDict
 
 from rule_matcher import match_rules, resolve_path
 from cascade_processor import process as cascade_process
+from core.runtime import Runtime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -56,6 +57,18 @@ class EngineResponse(BaseModel):
     status: str = "ok"
     matched_rules: List[str]
     merged_output: Dict[str, Any]
+
+
+class JudgeRequest(BaseModel):
+    """v4 核心闭环请求（替代旧 Fact 的 symptoms 视角，直接接收作答信号）。"""
+    user_id: str
+    question_id: str = ""
+    user_input: str = ""
+    correct_answer: str = ""
+    response_time_ms: int = 0
+    hint_used: bool = False
+    answer_changed: bool = False
+    tp_id: Optional[str] = None
 
 
 # ---------- 知识库（Mock）----------
@@ -95,6 +108,7 @@ class MockKnowledgeBase:
 
 
 kb = MockKnowledgeBase()
+runtime = Runtime()
 app = FastAPI(title="BestBay 决策层引擎", version="v1")
 
 # 允许前端（Web / 桌面 / 模拟器）跨域访问决策层接口。开发期放开全部来源。
@@ -132,6 +146,28 @@ def judge(fact: Fact):
 @app.get("/health")
 def health():
     return {"status": "ok", "rules_loaded": len(kb.get_enabled_rules())}
+
+
+@app.post("/api/v1/judge", response_model=dict)
+def judge_v4(req: JudgeRequest):
+    """v4 核心闭环入口：返回 diagnosis / root_cause / mastery / next_action。
+
+    对比旧 /api/v1/engine/judge：不依赖 cascade_processor，直接走 core.Runtime。
+    """
+    try:
+        question = req.model_dump()
+        return runtime.process(req.user_id, question)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"v4 engine error: {e}")
+
+
+@app.get("/api/v1/student/{user_id}/summary", response_model=dict)
+def student_summary(user_id: str):
+    """A2：学生认知记忆摘要 —— 直接回答『这个学生最主要的问题是什么？』。"""
+    try:
+        return runtime.summarize(user_id)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"summary error: {e}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1388 @@
+{
+  "version": "1.0",
+  "layers": {
+    "0_sentence_foundation": {
+      "description": "句子基础 · 高考得分基石",
+      "nodes": [
+        "TP001",
+        "TP002",
+        "TP003",
+        "TP004"
+      ]
+    },
+    "1_verb_system": {
+      "description": "动词系统 · 核心语法引擎",
+      "nodes": [
+        "TP005",
+        "TP006",
+        "TP007",
+        "TP008"
+      ]
+    },
+    "2_clause_structure": {
+      "description": "句法结构 · 长难句基础",
+      "nodes": [
+        "TP009",
+        "TP010",
+        "TP011",
+        "TP012"
+      ]
+    },
+    "3_reading_ability": {
+      "description": "阅读能力 · 信息提取",
+      "nodes": [
+        "TP013",
+        "TP014",
+        "TP015",
+        "TP016"
+      ]
+    },
+    "4_lexical": {
+      "description": "词法 · 词汇与搭配",
+      "nodes": [
+        "TP017",
+        "TP018",
+        "TP019",
+        "TP020"
+      ]
+    },
+    "5_writing": {
+      "description": "写作 · 输出能力",
+      "nodes": [
+        "TP021",
+        "TP022",
+        "TP023",
+        "TP024"
+      ]
+    },
+    "6_exam_strategy": {
+      "description": "考试策略 · 临场发挥",
+      "nodes": [
+        "TP025",
+        "TP026",
+        "TP027",
+        "TP028"
+      ]
+    }
+  },
+  "nodes": {
+    "TP001": {
+      "name": "五大句型",
+      "layer": 0,
+      "score_weight": 3.0,
+      "description": "主谓/主谓宾/主系表/主谓宾宾/主谓宾补",
+      "domain": "grammar",
+      "sub_domain": "sentence_pattern",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [],
+      "unlocks": [
+        "TP002",
+        "TP003",
+        "TP004",
+        "TP007",
+        "TP017",
+        "TP018",
+        "TP028",
+        "TP031",
+        "TP032",
+        "TP033"
+      ]
+    },
+    "TP002": {
+      "name": "谓语识别",
+      "layer": 0,
+      "score_weight": 3.5,
+      "description": "区分谓语动词与非谓语",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP003",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP004",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP001"
+      ],
+      "unlocks": [
+        "TP003",
+        "TP004",
+        "TP005",
+        "TP006",
+        "TP009",
+        "TP010",
+        "TP011",
+        "TP028",
+        "TP030"
+      ]
+    },
+    "TP003": {
+      "name": "主谓一致",
+      "layer": 0,
+      "score_weight": 2.5,
+      "description": "主语与谓语在数上保持一致",
+      "domain": "grammar",
+      "sub_domain": "agreement",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP005",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP006",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP001",
+        "TP002"
+      ],
+      "unlocks": [
+        "TP005",
+        "TP028"
+      ]
+    },
+    "TP004": {
+      "name": "时态基础",
+      "layer": 0,
+      "score_weight": 3.0,
+      "description": "一般/现在/过去/将来时",
+      "domain": "grammar",
+      "sub_domain": "tense",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP006",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP007",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP001",
+        "TP002"
+      ],
+      "unlocks": [
+        "TP006",
+        "TP007",
+        "TP008",
+        "TP028"
+      ]
+    },
+    "TP005": {
+      "name": "非谓语",
+      "layer": 1,
+      "score_weight": 3.5,
+      "description": "doing/to do/done 用法",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP009",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP010",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP002",
+        "TP003"
+      ],
+      "unlocks": [
+        "TP009",
+        "TP021",
+        "TP022",
+        "TP028",
+        "TP034",
+        "TP035",
+        "TP036"
+      ]
+    },
+    "TP006": {
+      "name": "被动语态",
+      "layer": 1,
+      "score_weight": 2.5,
+      "description": "be + done 结构与用法",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP002",
+        "TP004"
+      ],
+      "unlocks": [
+        "TP028"
+      ]
+    },
+    "TP007": {
+      "name": "情态动词",
+      "layer": 1,
+      "score_weight": 2.0,
+      "description": "can/must/should/may 等",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP008",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP001",
+        "TP004"
+      ],
+      "unlocks": [
+        "TP008"
+      ]
+    },
+    "TP008": {
+      "name": "虚拟语气",
+      "layer": 1,
+      "score_weight": 1.5,
+      "description": "if 条件句虚拟",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP030",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP004",
+        "TP007"
+      ],
+      "unlocks": [
+        "TP021"
+      ]
+    },
+    "TP009": {
+      "name": "定语从句",
+      "layer": 2,
+      "score_weight": 3.0,
+      "description": "which/that/who/whom/whose",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP013",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP002",
+        "TP005"
+      ],
+      "unlocks": [
+        "TP012",
+        "TP013",
+        "TP021",
+        "TP023",
+        "TP028",
+        "TP029",
+        "TP038",
+        "TP040"
+      ]
+    },
+    "TP010": {
+      "name": "名词性从句",
+      "layer": 2,
+      "score_weight": 2.5,
+      "description": "that/what/if/whether 引导",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP009",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP037",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP002"
+      ],
+      "unlocks": [
+        "TP012",
+        "TP013",
+        "TP021",
+        "TP023",
+        "TP028",
+        "TP037",
+        "TP039"
+      ]
+    },
+    "TP011": {
+      "name": "状语从句",
+      "layer": 2,
+      "score_weight": 2.5,
+      "description": "when/while/although/because",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP013",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP002"
+      ],
+      "unlocks": [
+        "TP013",
+        "TP023",
+        "TP024",
+        "TP028"
+      ]
+    },
+    "TP012": {
+      "name": "插入结构",
+      "layer": 2,
+      "score_weight": 2.0,
+      "description": "插入语/同位语/省略句",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP013",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP039",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP009",
+        "TP010"
+      ],
+      "unlocks": []
+    },
+    "TP013": {
+      "name": "长难句切分",
+      "layer": 3,
+      "score_weight": 3.5,
+      "description": "主干提取+修饰剥离",
+      "domain": "reading",
+      "sub_domain": "sentence_parsing",
+      "skill_type": "application",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP014",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP015",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP009",
+        "TP010",
+        "TP011"
+      ],
+      "unlocks": [
+        "TP014",
+        "TP015",
+        "TP016"
+      ]
+    },
+    "TP014": {
+      "name": "指代关系",
+      "layer": 3,
+      "score_weight": 2.5,
+      "description": "代词/定语从句指代判断",
+      "domain": "reading",
+      "sub_domain": "attitude",
+      "skill_type": "application",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP026",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP013"
+      ],
+      "unlocks": [
+        "TP026"
+      ]
+    },
+    "TP015": {
+      "name": "逻辑关系",
+      "layer": 3,
+      "score_weight": 3.0,
+      "description": "因果/转折/并列/递进",
+      "domain": "reading",
+      "sub_domain": "inference",
+      "skill_type": "application",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP026",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP027",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP013"
+      ],
+      "unlocks": [
+        "TP016",
+        "TP026",
+        "TP027"
+      ]
+    },
+    "TP016": {
+      "name": "信息压缩",
+      "layer": 3,
+      "score_weight": 2.0,
+      "description": "主旨概括/段落大意",
+      "domain": "reading",
+      "sub_domain": "structure",
+      "skill_type": "application",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP026",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP013",
+        "TP015"
+      ],
+      "unlocks": [
+        "TP026",
+        "TP027"
+      ]
+    },
+    "TP017": {
+      "name": "词性转换",
+      "layer": 4,
+      "score_weight": 2.5,
+      "description": "形容词↔副词↔名词",
+      "domain": "vocabulary",
+      "sub_domain": "word_family",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7,
+        "cloze": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP019",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP001"
+      ],
+      "unlocks": [
+        "TP019",
+        "TP020"
+      ]
+    },
+    "TP018": {
+      "name": "固定搭配",
+      "layer": 4,
+      "score_weight": 3.0,
+      "description": "动词/介词/形容词固定短语",
+      "domain": "vocabulary",
+      "sub_domain": "collocation",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7,
+        "cloze": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP034",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP035",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP036",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP001"
+      ],
+      "unlocks": [
+        "TP020"
+      ]
+    },
+    "TP019": {
+      "name": "近义辨析",
+      "layer": 4,
+      "score_weight": 3.0,
+      "description": "affect/effect 等高频混淆对",
+      "domain": "vocabulary",
+      "sub_domain": "word_family",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7,
+        "cloze": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP017"
+      ],
+      "unlocks": [
+        "TP025"
+      ]
+    },
+    "TP020": {
+      "name": "语境推断",
+      "layer": 4,
+      "score_weight": 3.5,
+      "description": "根据上下文猜词/判断含义",
+      "domain": "vocabulary",
+      "sub_domain": "meaning",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7,
+        "cloze": 0.55
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP025",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP017",
+        "TP018"
+      ],
+      "unlocks": [
+        "TP025"
+      ]
+    },
+    "TP021": {
+      "name": "高级句型",
+      "layer": 5,
+      "score_weight": 3.5,
+      "description": "倒装/强调/虚拟在写作中的应用",
+      "domain": "writing",
+      "sub_domain": "sentence_upgrade",
+      "skill_type": "production",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP022",
+          "weight": 0.7
+        },
+        {
+          "tp": "TP023",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP005",
+        "TP008",
+        "TP009",
+        "TP010"
+      ],
+      "unlocks": [
+        "TP022",
+        "TP023"
+      ]
+    },
+    "TP022": {
+      "name": "非谓语写作",
+      "layer": 5,
+      "score_weight": 3.0,
+      "description": "非谓语作状语/定语在写作中",
+      "domain": "writing",
+      "sub_domain": "sentence_upgrade",
+      "skill_type": "production",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP023",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP005",
+        "TP021"
+      ],
+      "unlocks": []
+    },
+    "TP023": {
+      "name": "从句写作",
+      "layer": 5,
+      "score_weight": 3.0,
+      "description": "定语/状语从句在写作中",
+      "domain": "writing",
+      "sub_domain": "argument",
+      "skill_type": "production",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP009",
+        "TP010",
+        "TP011",
+        "TP021"
+      ],
+      "unlocks": []
+    },
+    "TP024": {
+      "name": "连接词",
+      "layer": 5,
+      "score_weight": 2.0,
+      "description": "however/therefore/furthermore",
+      "domain": "writing",
+      "sub_domain": "coherence",
+      "skill_type": "production",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "transfer_targets": [
+        {
+          "tp": "TP023",
+          "weight": 0.7
+        }
+      ],
+      "requires": [
+        "TP011"
+      ],
+      "unlocks": []
+    },
+    "TP025": {
+      "name": "完形逻辑",
+      "layer": 6,
+      "score_weight": 3.5,
+      "description": "上下文逻辑 + 词义匹配",
+      "domain": "reading",
+      "sub_domain": "inference",
+      "skill_type": "application",
+      "exam_usage": {
+        "cloze": 0.95,
+        "reading": 0.7
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP019",
+        "TP020"
+      ],
+      "unlocks": []
+    },
+    "TP026": {
+      "name": "阅读定位",
+      "layer": 6,
+      "score_weight": 3.0,
+      "description": "快速定位关键信息",
+      "domain": "reading",
+      "sub_domain": "structure",
+      "skill_type": "application",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP014",
+        "TP015",
+        "TP016"
+      ],
+      "unlocks": []
+    },
+    "TP027": {
+      "name": "七选五",
+      "layer": 6,
+      "score_weight": 2.0,
+      "description": "句间衔接+段落匹配",
+      "domain": "reading",
+      "sub_domain": "structure",
+      "skill_type": "application",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP015",
+        "TP016"
+      ],
+      "unlocks": []
+    },
+    "TP028": {
+      "name": "语法填空预测",
+      "layer": 6,
+      "score_weight": 2.5,
+      "description": "考点预判与填词策略",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP001",
+        "TP002",
+        "TP003",
+        "TP004",
+        "TP005",
+        "TP006",
+        "TP009",
+        "TP010",
+        "TP011"
+      ],
+      "unlocks": []
+    },
+    "TP029": {
+      "name": "强调句",
+      "layer": 1,
+      "score_weight": 1.5,
+      "description": "It is...that 结构",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP009"
+      ],
+      "unlocks": []
+    },
+    "TP030": {
+      "name": "倒装句",
+      "layer": 1,
+      "score_weight": 1.5,
+      "description": "否定词前置倒装/完全倒装",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP002"
+      ],
+      "unlocks": []
+    },
+    "TP031": {
+      "name": "感叹句",
+      "layer": 0,
+      "score_weight": 1.0,
+      "description": "What/How 引导",
+      "domain": "grammar",
+      "sub_domain": "sentence_pattern",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP001"
+      ],
+      "unlocks": []
+    },
+    "TP032": {
+      "name": "反意疑问句",
+      "layer": 0,
+      "score_weight": 1.0,
+      "description": "前肯后否/前否后肯",
+      "domain": "grammar",
+      "sub_domain": "sentence_pattern",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP001"
+      ],
+      "unlocks": []
+    },
+    "TP033": {
+      "name": "祈使句",
+      "layer": 0,
+      "score_weight": 1.0,
+      "description": "命令/请求/建议",
+      "domain": "grammar",
+      "sub_domain": "sentence_pattern",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP001"
+      ],
+      "unlocks": []
+    },
+    "TP034": {
+      "name": "分词短语",
+      "layer": 1,
+      "score_weight": 2.5,
+      "description": "现在分词/过去分词作状语",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP005"
+      ],
+      "unlocks": []
+    },
+    "TP035": {
+      "name": "不定式短语",
+      "layer": 1,
+      "score_weight": 2.5,
+      "description": "to do 作目的/结果/原因",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP005"
+      ],
+      "unlocks": []
+    },
+    "TP036": {
+      "name": "动名词短语",
+      "layer": 1,
+      "score_weight": 2.0,
+      "description": "doing 作主语/宾语",
+      "domain": "grammar",
+      "sub_domain": "verb_system",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP005"
+      ],
+      "unlocks": []
+    },
+    "TP037": {
+      "name": "同位语从句",
+      "layer": 2,
+      "score_weight": 2.0,
+      "description": "that 引导的名词性从句",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP010"
+      ],
+      "unlocks": []
+    },
+    "TP038": {
+      "name": "非限制性定语从句",
+      "layer": 2,
+      "score_weight": 2.0,
+      "description": "逗号分隔, 补充信息",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP009"
+      ],
+      "unlocks": []
+    },
+    "TP039": {
+      "name": "省略句",
+      "layer": 2,
+      "score_weight": 1.5,
+      "description": "状语从句省略/谓语省略",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP010"
+      ],
+      "unlocks": []
+    },
+    "TP040": {
+      "name": "分隔结构",
+      "layer": 2,
+      "score_weight": 2.0,
+      "description": "主谓分离/宾语后置",
+      "domain": "grammar",
+      "sub_domain": "clause",
+      "skill_type": "recognition",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "transfer_targets": [],
+      "requires": [
+        "TP009"
+      ],
+      "unlocks": []
+    }
+  },
+  "dependencies": {
+    "TP002": {
+      "requires": [
+        "TP001"
+      ],
+      "next_skills": [
+        "TP003",
+        "TP004"
+      ]
+    },
+    "TP003": {
+      "requires": [
+        "TP001",
+        "TP002"
+      ],
+      "next_skills": [
+        "TP005",
+        "TP006"
+      ]
+    },
+    "TP004": {
+      "requires": [
+        "TP001",
+        "TP002"
+      ],
+      "next_skills": [
+        "TP006",
+        "TP007"
+      ]
+    },
+    "TP005": {
+      "requires": [
+        "TP002",
+        "TP003"
+      ],
+      "next_skills": [
+        "TP009",
+        "TP010"
+      ]
+    },
+    "TP006": {
+      "requires": [
+        "TP002",
+        "TP004"
+      ],
+      "next_skills": []
+    },
+    "TP007": {
+      "requires": [
+        "TP001",
+        "TP004"
+      ],
+      "next_skills": [
+        "TP008"
+      ]
+    },
+    "TP008": {
+      "requires": [
+        "TP004",
+        "TP007"
+      ],
+      "next_skills": [
+        "TP030"
+      ]
+    },
+    "TP009": {
+      "requires": [
+        "TP002",
+        "TP005"
+      ],
+      "next_skills": [
+        "TP013"
+      ]
+    },
+    "TP010": {
+      "requires": [
+        "TP002"
+      ],
+      "next_skills": [
+        "TP009",
+        "TP037"
+      ]
+    },
+    "TP011": {
+      "requires": [
+        "TP002"
+      ],
+      "next_skills": [
+        "TP013"
+      ]
+    },
+    "TP012": {
+      "requires": [
+        "TP009",
+        "TP010"
+      ],
+      "next_skills": [
+        "TP013",
+        "TP039"
+      ]
+    },
+    "TP013": {
+      "requires": [
+        "TP009",
+        "TP010",
+        "TP011"
+      ],
+      "next_skills": [
+        "TP014",
+        "TP015"
+      ]
+    },
+    "TP014": {
+      "requires": [
+        "TP013"
+      ],
+      "next_skills": [
+        "TP026"
+      ]
+    },
+    "TP015": {
+      "requires": [
+        "TP013"
+      ],
+      "next_skills": [
+        "TP026",
+        "TP027"
+      ]
+    },
+    "TP016": {
+      "requires": [
+        "TP013",
+        "TP015"
+      ],
+      "next_skills": [
+        "TP026"
+      ]
+    },
+    "TP017": {
+      "requires": [
+        "TP001"
+      ],
+      "next_skills": [
+        "TP019"
+      ]
+    },
+    "TP018": {
+      "requires": [
+        "TP001"
+      ],
+      "next_skills": [
+        "TP034",
+        "TP035",
+        "TP036"
+      ]
+    },
+    "TP019": {
+      "requires": [
+        "TP017"
+      ],
+      "next_skills": []
+    },
+    "TP020": {
+      "requires": [
+        "TP017",
+        "TP018"
+      ],
+      "next_skills": [
+        "TP025"
+      ]
+    },
+    "TP021": {
+      "requires": [
+        "TP005",
+        "TP008",
+        "TP009",
+        "TP010"
+      ],
+      "next_skills": [
+        "TP022",
+        "TP023"
+      ]
+    },
+    "TP022": {
+      "requires": [
+        "TP005",
+        "TP021"
+      ],
+      "next_skills": [
+        "TP023"
+      ]
+    },
+    "TP023": {
+      "requires": [
+        "TP009",
+        "TP010",
+        "TP011",
+        "TP021"
+      ],
+      "next_skills": []
+    },
+    "TP024": {
+      "requires": [
+        "TP011"
+      ],
+      "next_skills": [
+        "TP023"
+      ]
+    },
+    "TP025": {
+      "requires": [
+        "TP019",
+        "TP020"
+      ],
+      "next_skills": []
+    },
+    "TP026": {
+      "requires": [
+        "TP014",
+        "TP015",
+        "TP016"
+      ],
+      "next_skills": []
+    },
+    "TP027": {
+      "requires": [
+        "TP015",
+        "TP016"
+      ],
+      "next_skills": []
+    },
+    "TP028": {
+      "requires": [
+        "TP001",
+        "TP002",
+        "TP003",
+        "TP004",
+        "TP005",
+        "TP006",
+        "TP009",
+        "TP010",
+        "TP011"
+      ],
+      "next_skills": []
+    },
+    "TP029": {
+      "requires": [
+        "TP009"
+      ],
+      "next_skills": []
+    },
+    "TP030": {
+      "requires": [
+        "TP002"
+      ],
+      "next_skills": []
+    },
+    "TP031": {
+      "requires": [
+        "TP001"
+      ],
+      "next_skills": []
+    },
+    "TP032": {
+      "requires": [
+        "TP001"
+      ],
+      "next_skills": []
+    },
+    "TP033": {
+      "requires": [
+        "TP001"
+      ],
+      "next_skills": []
+    },
+    "TP034": {
+      "requires": [
+        "TP005"
+      ],
+      "next_skills": []
+    },
+    "TP035": {
+      "requires": [
+        "TP005"
+      ],
+      "next_skills": []
+    },
+    "TP036": {
+      "requires": [
+        "TP005"
+      ],
+      "next_skills": []
+    },
+    "TP037": {
+      "requires": [
+        "TP010"
+      ],
+      "next_skills": []
+    },
+    "TP038": {
+      "requires": [
+        "TP009"
+      ],
+      "next_skills": []
+    },
+    "TP039": {
+      "requires": [
+        "TP010"
+      ],
+      "next_skills": []
+    },
+    "TP040": {
+      "requires": [
+        "TP009"
+      ],
+      "next_skills": []
+    }
+  }
+}

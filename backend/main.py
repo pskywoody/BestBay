@@ -23,7 +23,7 @@ docs/judge_resp.json：
 import json
 import os
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from typing import Any, Dict, List, Optional
 
 from fastapi import FastAPI, HTTPException
@@ -75,6 +75,10 @@ _CLUSTERS_EXT_BY_ID = {c.get("cluster_id"): c for c in _CLUSTERS_EXT}
 # 周末急救包：收集用户在击杀中“挣扎过”的词（由 judge 把命中诊断的词写入）。
 # 结构 {word: reason}，reason 取命中规则的诊断正文，便于前端展示“为什么进包”。
 _WEEKEND_PACK: Dict[str, str] = {}
+
+# 错词本：记录用户答错 / 卡壳过的词（MVP 内存态，全局按 card_id 索引）。
+# 结构 {card_id: {word, meaning, pos, ph, example, hint, error_count, last_wrong_at}}。
+_WEAK_WORDS: Dict[str, Dict[str, Any]] = {}
 
 # word -> meaning 查表（覆盖基础库 + 全量库，供急救包/进度页反查释义）
 _WORD_MEANING: Dict[str, str] = {}
@@ -247,6 +251,54 @@ def _build_today_items(limit: int = 20) -> List[Dict[str, Any]]:
     return items
 
 
+def _track_weak_word(card_id: str, result: str) -> None:
+    """维护错词本：wrong/hesitated 累加错误次数与最后答错时间；correct 递减/移除。
+
+    反查逻辑与 _build_today_items 对称：card_id 形如 {cluster_id}_{word}，
+    其中 cluster_id 本身也可能含 '_'（如 c0001），word 为单个词，故按【第一个】'_'
+    切分，再从富集库取释义/音标/例句/考点。
+    """
+    if result == "correct":
+        rec = _WEAK_WORDS.get(card_id)
+        if rec:
+            rec["error_count"] = max(0, rec.get("error_count", 0) - 1)
+            if rec["error_count"] <= 0:
+                _WEAK_WORDS.pop(card_id, None)
+            else:
+                _WEAK_WORDS[card_id] = rec
+        return
+    if result not in ("wrong", "hesitated"):
+        return
+    cid, _, w = card_id.partition("_")  # 第一个 '_' 之前是 cluster_id
+    ext = _CLUSTERS_EXT_BY_ID.get(cid, {})
+    exam_sentences = ext.get("exam_sentences", [])
+    example = exam_sentences[0].get("stem", "") if exam_sentences else ""
+    hint = exam_sentences[0].get("hint", "") if exam_sentences else ""
+    ph = ext.get("ph", "") or ""
+    # 在词簇的 family_nodes 里精确定位该 word 的释义
+    meaning = ""
+    for fn in ext.get("family_nodes", []):
+        if fn.get("word") == w:
+            meaning = fn.get("meaning", "")
+            break
+    if not meaning:
+        meaning = _WORD_MEANING.get(w, "")
+    rec = _WEAK_WORDS.get(card_id) or {
+        "card_id": card_id,
+        "word": w,
+        "meaning": meaning,
+        "pos": "",
+        "ph": ph,
+        "example": example,
+        "hint": hint,
+        "error_count": 0,
+        "last_wrong_at": "",
+    }
+    rec["error_count"] = rec.get("error_count", 0) + 1
+    rec["last_wrong_at"] = datetime.now().isoformat()
+    _WEAK_WORDS[card_id] = rec
+
+
 def _srs_feedback(card_id: str, result: str, dwell_time: int) -> Dict[str, Any]:
     st = _SRS.get(card_id) or {"interval": 1, "ease": 2.5, "level": 0}
     correct = result == "correct"
@@ -259,6 +311,10 @@ def _srs_feedback(card_id: str, result: str, dwell_time: int) -> Dict[str, Any]:
         st["ease"] = max(1.3, st["ease"] - 0.2)
         st["interval"] = max(1, round(st["interval"] * 0.5))
     _SRS[card_id] = st
+
+    # 错词本：记录答错 / 卡壳过的词；答对则递减 / 移除。
+    _track_weak_word(card_id, result)
+
     next_review = (date.today() + timedelta(days=st["interval"])).isoformat()
     return {
         "card_id": card_id,
@@ -408,6 +464,20 @@ def srs_weekend_pack(user_id: str = "demo") -> Dict[str, Any]:
         "total": len(items),
         "items": items,
     }
+
+
+@app.get("/api/v1/srs/weak_words")
+def srs_weak_words(user_id: str = "demo") -> Dict[str, Any]:
+    """错词本（C 功能）：返回用户答错 / 卡壳过的单词（含错误次数、最后答错时间）。
+
+    按错误次数降序、其次最后答错时间降序排列。数据来自内存态 SRS（MVP）。
+    """
+    items = sorted(
+        _WEAK_WORDS.values(),
+        key=lambda r: (r.get("error_count", 0), r.get("last_wrong_at", "")),
+        reverse=True,
+    )
+    return {"total": len(items), "items": items}
 
 
 @app.get("/api/v1/srs/cluster_progress")
