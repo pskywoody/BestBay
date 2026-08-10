@@ -25,3 +25,12 @@ build/
 Thumbs.db
 .DS_Store
 node_modules/
+
+# ===== Runtime student profiles (PII / runtime state, do not ship) =====
+# 注：repository.py 实际写入 backend/data/users/（_BACKEND_DIR=backend），
+#     故必须以 backend/data/users/ 为准；backend/src/data/users/ 一并忽略以防万一。
+backend/data/users/
+backend/src/data/users/
+
+# ===== Temp smoke-test scripts =====
+*_smoke*.py

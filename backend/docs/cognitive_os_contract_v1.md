@@ -5,7 +5,7 @@
 > + Runtime + API.
 > All field names and formulas below are read directly from the frozen source
 > (`backend/src/core/runtime.py`, `backend/src/student_model/models.py`,
-> `backend/src/student_model/misconception.py`, `backend/src/core/memory.py`).
+> `backend/src/student_model/misconception.py`, `backend/src/core/memory_projection.py`).
 > Next phase (Transfer Engine) MUST consume only `Runtime.summarize()` — never the
 > internal fields of `StudentModel`.
 

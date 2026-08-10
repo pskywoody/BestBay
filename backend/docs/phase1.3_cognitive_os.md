@@ -41,7 +41,7 @@ LearningOrchestrator                 ← core/orchestrator.py（新核心，取�
  │
  ├─ Evidence Collector               ← diagnosis_engine/evidence.py
  ├─ Diagnosis Engine                 ← diagnosis_engine/service.py（Bug + 根因）
- ├─ Memory (Learning Memory)         ← core/memory.py
+ ├─ Memory (Learning Memory)         ← core/memory_projection.py
  ├─ Transfer Engine                 ← core/transfer.py
  ├─ Goal Engine                     ← core/goal.py（延后）
  └─ Learning Policy                 ← learning_policy/selector.py
