@@ -1,0 +1,17 @@
+{
+  "session_id": "sess-001",
+  "user_id": "u-001",
+  "current_word": "address",
+  "action_type": "answer_submit",
+  "dwell_time": 3000,
+  "context": {
+    "sentence": "Please address the letter to the manager.",
+    "pos_before": "verb",
+    "pos_after": "verb",
+    "semantic_tags": ["写信", "处理", "致辞"]
+  },
+  "historical_behavior": {
+    "consecutive_fast_know": 3,
+    "error_count_24h": 1
+  }
+}

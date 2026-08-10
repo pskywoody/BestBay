@@ -1,0 +1,355 @@
+{
+  "_meta": {
+    "version": "v1",
+    "generated_by": "BestBay 决策层规则库",
+  "rule_families": {
+    "D": "Diagnostic 考点诊断（P1，强弹窗主诊断）",
+    "S": "SRS 调度指令（P2，触发复习调度）",
+    "C": "Confusion 混淆对（P1/P2，诊断+调度）",
+    "P": "Psych/Behavior 行为心理（P3，状态栏次诊断）",
+    "G": "Grammar 语法规则（P1，强弹窗主诊断，按 context.error_type 触发）"
+  },
+    "note": "采用 Phase 1.2 显式编号（D001-D006 / S001-S004 / C001-C004 / P001-P003 = 17 条）。见 blockers.md B-002。"
+  },
+  "rules": [
+    {
+      "rule_id": "D001",
+      "name": "形副混淆·修饰对象",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "POS_MISMATCH" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【得分规则】形容词修饰名词、副词修饰动词/形容词！本句需填 {{context.pos_after}}。" },
+        "add_tag": "形副转换薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "adj_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "D002",
+      "name": "冠词缺失/错用",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "ARTICLE" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【得分规则】可数单数名词前必须加 a/an/the！注意泛指/特指。" },
+        "add_tag": "冠词薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "article_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "D003",
+      "name": "时态误用",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "TENSE" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【得分规则】看时间状语定时态！yesterday→过去时，since→现在完成时。" },
+        "add_tag": "时态薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "tense_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "D004",
+      "name": "主谓一致错误",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "SUBJECT_VERB" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【得分规则】主语单复数决定谓语！either...or 就近一致。" },
+        "add_tag": "主谓一致薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "sv_agreement_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "D005",
+      "name": "非谓语误用",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "NONFINITE" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【得分规则】句中已有谓语，再用动词要用 to do / doing / done！" },
+        "add_tag": "非谓语薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "nonfinite_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "D006",
+      "name": "介词搭配错误",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "PREPOSITION" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【得分规则】固定搭配记介词！depend on / interested in / aware of。" },
+        "add_tag": "介词搭配薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "prep_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "S001",
+      "name": "多音词 address 强制高频复习",
+      "priority": 2,
+      "enabled": true,
+      "conditions": [
+        { "fact": "word", "operator": "eq", "value": "address" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【多音词】address 名/动同形：n.地址 / v.演说，重音不同！" },
+        "add_tag": "多音词待巩固",
+        "schedule_word": { "action": "schedule_word", "target": "address", "delay": 0 },
+        "force_quiz": true
+      }
+    },
+    {
+      "rule_id": "S002",
+      "name": "多音词 record 强制高频复习",
+      "priority": 2,
+      "enabled": true,
+      "conditions": [
+        { "fact": "word", "operator": "eq", "value": "record" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【多音词】record 名前动后：n./ˈrekɔːd/ 记录 / v./rɪˈkɔːd/ 录制！" },
+        "add_tag": "多音词待巩固",
+        "schedule_word": { "action": "schedule_word", "target": "record", "delay": 0 },
+        "force_quiz": true
+      }
+    },
+    {
+      "rule_id": "S003",
+      "name": "多音词 conduct 强制高频复习",
+      "priority": 2,
+      "enabled": true,
+      "conditions": [
+        { "fact": "word", "operator": "eq", "value": "conduct" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【多音词】conduct 名前动后：n.行为 / v.引导、导电！" },
+        "add_tag": "多音词待巩固",
+        "schedule_word": { "action": "schedule_word", "target": "conduct", "delay": 0 },
+        "force_quiz": true
+      }
+    },
+    {
+      "rule_id": "S004",
+      "name": "多音词 present 强制高频复习",
+      "priority": 2,
+      "enabled": true,
+      "conditions": [
+        { "fact": "word", "operator": "eq", "value": "present" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【多音词】present 名/形前、动后：n./adj.礼物·出席的 / v.呈现！" },
+        "add_tag": "多音词待巩固",
+        "schedule_word": { "action": "schedule_word", "target": "present", "delay": 0 },
+        "force_quiz": true
+      }
+    },
+    {
+      "rule_id": "C001",
+      "name": "affect / effect 混淆",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.confusion_pair", "operator": "eq", "value": "affect_effect" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【混淆对】affect 是动词(v.影响)，effect 是名词(n.影响/效果)！" },
+        "add_tag": "affect_effect混淆",
+        "schedule_confusion_pair": { "action": "schedule_confusion_pair", "target": "affect_effect", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "C002",
+      "name": "adapt / adopt 混淆",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.confusion_pair", "operator": "eq", "value": "adapt_adopt" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【混淆对】adapt 适应/改编，adopt 采纳/收养，别写串！" },
+        "add_tag": "adapt_adopt混淆",
+        "schedule_confusion_pair": { "action": "schedule_confusion_pair", "target": "adapt_adopt", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "C003",
+      "name": "quite / quiet 混淆",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.confusion_pair", "operator": "eq", "value": "quite_quiet" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【混淆对】quite 相当/很，quiet 安静的，e 和 t 别写反！" },
+        "add_tag": "quite_quiet混淆",
+        "schedule_confusion_pair": { "action": "schedule_confusion_pair", "target": "quite_quiet", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "C004",
+      "name": "lie / lay 混淆",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.confusion_pair", "operator": "eq", "value": "lie_lay" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【混淆对】lie 躺/说谎，lay 放置(及物)；过去式 lay/lied 易混！" },
+        "add_tag": "lie_lay混淆",
+        "schedule_confusion_pair": { "action": "schedule_confusion_pair", "target": "lie_lay", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "P001",
+      "name": "答题犹豫（ dwell > 4000ms ）",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "dwell_time", "operator": "gt", "value": 3000 }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "⚠️ 检测到犹豫（>3秒）→ 已标记，建议加入今日加练。" },
+        "add_tag": "高频卡壳待观察",
+        "schedule_word": { "action": "schedule_word", "target": "{{target_word}}", "delay": "4h" }
+      }
+    },
+    {
+      "rule_id": "P002",
+      "name": "重复错误（repeated_errors >= 2）",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        { "fact": "historical_behavior.repeated_errors", "operator": "gte", "value": 2 }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "⚠️ 该词已连续错 2 次以上 → 标记为顽固死角，进入周末急救包。" },
+        "add_tag": "顽固死角",
+        "add_to_weekend_pack": true
+      }
+    },
+    {
+      "rule_id": "P003",
+      "name": "低频复习提醒（total_correct 偏低）",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        { "fact": "historical_behavior.total_correct", "operator": "lte", "value": 1 }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "ℹ️ 该词正确次数偏低 → 提升复习优先级。" },
+        "add_tag": "需提频复习",
+        "schedule_word": { "action": "schedule_word", "target": "{{target_word}}", "delay": "1d" }
+      }
+    },
+    {
+      "rule_id": "G001",
+      "name": "非谓语·to do",
+      "category": "G",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "WRONG_VERB_FORM" },
+        { "fact": "context.verb_trigger", "operator": "in", "value": ["want", "decide", "refuse", "hope", "plan", "expect", "afford"] }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【非谓语】want/decide/refuse/hope/plan/expect/afford 等动词后面接 to do，不定式作宾语。" },
+        "add_tag": "非谓语to_do薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "to_do_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "G002",
+      "name": "非谓语·doing",
+      "category": "G",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "WRONG_VERB_FORM" },
+        { "fact": "context.verb_trigger", "operator": "in", "value": ["enjoy", "avoid", "mind", "finish", "practice", "suggest", "consider"] }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【非谓语】enjoy/avoid/mind/finish/practice/suggest/consider 等动词后面接 doing，动名词作宾语。" },
+        "add_tag": "非谓语doing薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "doing_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "G003",
+      "name": "定语从句·关系代词",
+      "category": "G",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "RELATIVE_CLAUSE_ERROR" },
+        { "fact": "context.clause_missing", "operator": "in", "value": ["subject", "object"] }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【定语从句】先行词是人/物，缺主语用 who/which，缺宾语用 whom/which。" },
+        "add_tag": "定语从句关系代词薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "relative_clause_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "G004",
+      "name": "定语从句·关系副词",
+      "category": "G",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "RELATIVE_CLAUSE_ERROR" },
+        { "fact": "context.sentence_complete", "operator": "eq", "value": true }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【定语从句】句子完整，先行词表时间/地点/原因，用 when/where/why。" },
+        "add_tag": "定语从句关系副词薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "relative_adv_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "G005",
+      "name": "时态·主将从现",
+      "category": "G",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "TENSE_ERROR" },
+        { "fact": "context.main_clause_tense", "operator": "eq", "value": "future" },
+        { "fact": "context.sub_clause_type", "operator": "eq", "value": "time" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【时态】主将从现：主句将来时，时间状语从句用一般现在表将来。" },
+        "add_tag": "时态主将从现薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "tense_family", "delay": 0 }
+      }
+    },
+    {
+      "rule_id": "G006",
+      "name": "虚拟语气·wish",
+      "category": "G",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        { "fact": "context.error_type", "operator": "eq", "value": "SUBJUNCTIVE_ERROR" },
+        { "fact": "context.trigger_word", "operator": "eq", "value": "wish" }
+      ],
+      "conclusions": {
+        "show_diagnosis": { "text": "【虚拟语气】wish 后接过去式，表与现在事实相反的虚拟语气。" },
+        "add_tag": "虚拟语气薄弱",
+        "schedule_cluster": { "action": "schedule_cluster", "target": "subjunctive_family", "delay": 0 }
+      }
+    }
+  ]
+}

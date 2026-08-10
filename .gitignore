@@ -1,0 +1,27 @@
+# ===== Logs & build output =====
+*.log
+*.bak
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# ===== Agent internal memory / state (do not ship) =====
+.workbuddy-ai/
+
+# ===== Flutter / Dart artifacts =====
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+
+# ===== OS / Node =====
+Thumbs.db
+.DS_Store
+node_modules/

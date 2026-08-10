@@ -1,0 +1,1 @@
+{"status":"ok","matched_rules":["S001"],"merged_output":{"diagnosis_text":"","primary_diagnosis":"","secondary_diagnosis":"","tags":["多音词待巩固"],"schedules":[{"action":"schedule_word","target":"address","delay":0,"kind":"schedule_word"}],"ui_trigger":{"show_popup":false,"popup_style":"none","force_quiz":true,"add_to_weekend_pack":false}}}

@@ -1,0 +1,26 @@
+name: bestbay
+description: "百思背 BestBay —— 高三周末刷词专家系统（Android 优先）"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'   # Dart 3.3+（对应 Flutter 3.19）
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.0.2        # TTS 引擎（含 SSML 防御）
+  path_provider: ^2.1.2     # 本地存储
+  shared_preferences: ^2.2.2 # 用户配置
+  http: ^1.2.0              # 调用决策层 /api/v1/engine/judge
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/clusters.json   # 由 data/word_clusters_extended.json 复制（构建前同步）
