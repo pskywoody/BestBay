@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 from typing import Dict, List, Optional
 
 from core.memory_event import MemoryEvent
-from core.misconception import Misconception, MisconceptionDetector, event_weight
+from core.misconception import DetectedMisconception, MisconceptionDetector, event_weight
 
 
 # weakness_ranking 中：直接失败节点的责备权重
@@ -89,7 +89,7 @@ class LearningMemory:
         """True 表示尚未积累任何事件，应避免任何误诊。"""
         return len(self.events) == 0
 
-    def get_top_misconceptions(self, k: int = 3) -> List[Misconception]:
+    def get_top_misconceptions(self, k: int = 3) -> List[DetectedMisconception]:
         """返回置信度最高的前 k 个概念误区。"""
         return self.analyze().get("misconceptions", [])[:k]
 
@@ -99,7 +99,7 @@ class LearningMemory:
         Returns:
             {
               "status": "cold_start" | "ok",
-              "misconceptions": List[Misconception],   # 概念级误区
+              "misconceptions": List[DetectedMisconception],   # 概念级误区（瞬时检测产物）
               "weakness_ranking": List[dict],          # 认知级根因（blame 排序）
             }
 

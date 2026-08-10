@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.join(BACKEND, "src"))
 sys.path.insert(0, BACKEND)
 
 from core.memory_projection import LearningMemory
-from core.misconception import Misconception, MisconceptionDetector, event_weight
+from core.misconception import DetectedMisconception, MisconceptionDetector, event_weight
 from core.memory_event import MemoryEvent
 from student_model.models import StudentModel, KnowledgeState
 from student_model.repository import StudentRepository

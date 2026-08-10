@@ -1,8 +1,14 @@
-"""misconception.py —— 概念误区派生（即时计算，绝不持久化）。
+"""misconception.py —— 概念误区**派生/检测**层（即时计算，绝不持久化）。
 
 只消费 raw memory 里的「错题库事件」（correct==False 且 bug_id 非空），
-按 bug_id 聚合为 Misconception。concept 取自 bug_library 中该 bug 的 name；
-找不到匹配则标签为「未匹配已知Bug」。
+按 bug_id 聚合为 DetectedMisconception（**瞬时检测结果**，非持久事实）。
+
+⚠️ 架构卫生约定（Foundation Freeze 后、GoalSelector 前确认）：
+- 本模块的类 `DetectedMisconception` 是**检测层瞬时产物**，每次 analyze() 重新计算；
+- 持久化的「错误模式记忆」唯一正规来源是 `student_model.misconception.Misconception`
+  （由 `MisconceptionMemory` 累积，供 `Runtime.summarize()` 暴露给 Goal Engine）。
+- Goal Engine 只能消费 `Runtime.summarize()` 暴露的 canonical `Misconception`，
+  不得直接消费本模块的 `DetectedMisconception`，避免「同一输入双实现」污染评估。
 
 关键约束：
 - 这是「派生」层，不保存任何推断结果。每次 analyze() 调用都会重新计算，
@@ -47,8 +53,8 @@ def event_weight(timestamp: Optional[str], now: Optional[datetime] = None) -> fl
 
 
 @dataclass
-class Misconception:
-    """一条被派生的概念误区（非持久化事实）。
+class DetectedMisconception:
+    """一条被派生的概念误区（**非持久化、瞬时检测产物**，见模块 docstring 顶部约定）。
 
     Attributes:
         concept: 该 bug 对应的概念名（来自 bug_library 的 name）。
@@ -64,7 +70,7 @@ class Misconception:
 
 
 class MisconceptionDetector:
-    """把「错题库事件」按 bug_id 聚合 → 返回按 confidence 降序的 List[Misconception]。"""
+    """把「错题库事件」按 bug_id 聚合 → 返回按 confidence 降序的 List[DetectedMisconception]。"""
 
     def __init__(self, bug_matcher: Optional[BugMatcher] = None):
         # BugMatcher 懒加载，避免模块级与 diagnosis_engine 形成耦合
@@ -80,7 +86,7 @@ class MisconceptionDetector:
             return "未匹配已知Bug"
         return bug.get("name") or "未匹配已知Bug"
 
-    def detect(self, error_events: List[dict]) -> List[Misconception]:
+    def detect(self, error_events: List[dict]) -> List[DetectedMisconception]:
         """聚合错误事件为概念误区列表（按 confidence 降序）。
 
         Args:
@@ -96,10 +102,10 @@ class MisconceptionDetector:
             decayed[bug_id] = decayed.get(bug_id, 0.0) + w
             counts[bug_id] = counts.get(bug_id, 0) + 1
 
-        result: List[Misconception] = []
+        result: List[DetectedMisconception] = []
         for bug_id, decayed_evidence in decayed.items():
             confidence = decayed_evidence / (decayed_evidence + CONFIDENCE_PSEUDOCOUNT)
-            result.append(Misconception(
+            result.append(DetectedMisconception(
                 concept=self._resolve_name(bug_id),
                 bug_id=bug_id,
                 confidence=confidence,

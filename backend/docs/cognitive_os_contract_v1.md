@@ -93,10 +93,15 @@ This is the **exact** return shape of `Runtime.summarize(user_id)`
   ```
   i.e. freq 1 → 0.50, 2 → 0.75, 3 → 0.875, 6 → 0.984, …
   (This is the formula used by `Runtime.summarize()`. Note: the *separate*
-  `core/misconception.py::MisconceptionDetector` uses a different formula
-  `decayed / (decayed + 1.5)` for its internally-derived misconception list;
-  that detector output is NOT surfaced by `summarize()` and is not part of this
-  contract.)
+  `core/misconception.py::MisconceptionDetector` derives `DetectedMisconception`
+  instances via a different formula `decayed / (decayed + 1.5)` for its
+  internally-derived, **ephemeral** misconception list; that detector output is
+  NOT surfaced by `summarize()` and is not part of this contract. The canonical,
+  persisted misconception consumed by `Runtime.summarize()` / Goal Engine is
+  `student_model/misconception.py::Misconception`. The two are deliberately
+  distinct classes — `DetectedMisconception` (diagnostic / recency confidence,
+  carries `concept` + `evidence_count`) is never to be confused with
+  `Misconception` (persistence confidence, carries `frequency` + `tp_ids`).)
 
 ### Frozen example JSON block
 
