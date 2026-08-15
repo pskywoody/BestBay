@@ -1,0 +1,930 @@
+{
+  "user_id": "m6_evidence",
+  "knowledge_state": {},
+  "cognitive_profile": {
+    "syntax_detection": 0.0,
+    "memory_retention": 0.0,
+    "reading_speed": 0.0,
+    "attention_control": 0.0
+  },
+  "error_profile": {
+    "rule_missing": 0.0,
+    "concept_confusion": 0.0,
+    "careless_error": 0.0
+  },
+  "behavior": {},
+  "attempt_history": {
+    "records": [],
+    "max_len": 100
+  },
+  "cognitive_history": {
+    "by_tp": {}
+  },
+  "misconception_memory": {
+    "by_bug": {}
+  },
+  "learning_memory": {
+    "events": []
+  },
+  "created_at": "2026-08-14T23:50:31.663046",
+  "updated_at": "2026-08-14T23:50:31.663079",
+  "knowledge_mastery": {
+    "pos_error": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "non_finite": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "purpose": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "inference": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "preposition": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "clause": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "reference": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "collocation": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "logic_relation": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "vocabulary": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "pos": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "voice": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "tense": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "detail": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_unknown": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "collocation_error": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_confusion": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_sense": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "article": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_guess": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "main_idea": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "mood": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "nonfinite": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "tone": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "agreement": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "vocab::effect": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::affect": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::except": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::accept": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::economic": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::economical": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::adapt": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::adopt": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::raises": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::rises": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::raise": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::rise": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::historic": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::historical": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::principle": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::principal": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::complement": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::compliment": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::compliments": {
+      "mastery": 0.8865,
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    },
+    "vocab::complements": {
+      "mastery": 0.2589,
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "first_seen": "2026-06-01",
+      "last_practiced": "2026-06-01"
+    }
+  },
+  "domain_mastery": {},
+  "error_history": [
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::affect",
+      "domain": "",
+      "target": "vocab::affect",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::except",
+      "domain": "",
+      "target": "vocab::except",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::economic",
+      "domain": "",
+      "target": "vocab::economic",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::economical",
+      "domain": "",
+      "target": "vocab::economical",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::adopt",
+      "domain": "",
+      "target": "vocab::adopt",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::raises",
+      "domain": "",
+      "target": "vocab::raises",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::raise",
+      "domain": "",
+      "target": "vocab::raise",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::rise",
+      "domain": "",
+      "target": "vocab::rise",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::historical",
+      "domain": "",
+      "target": "vocab::historical",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::principle",
+      "domain": "",
+      "target": "vocab::principle",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::complement",
+      "domain": "",
+      "target": "vocab::complement",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::compliment",
+      "domain": "",
+      "target": "vocab::compliment",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    },
+    {
+      "ts": "2026-06-01",
+      "error_id": "vocab::complements",
+      "domain": "",
+      "target": "vocab::complements",
+      "confidence": 1.0,
+      "question_id": "",
+      "evidence": []
+    }
+  ],
+  "forgetting_curve": {
+    "vocab::effect": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::affect": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::except": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::accept": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::economic": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::economical": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::adapt": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::adopt": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::raises": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::rises": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::raise": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::rise": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::historic": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::historical": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::principle": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::principal": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::complement": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::compliment": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    },
+    "vocab::compliments": {
+      "last_practiced": "2026-06-01",
+      "strength": 3.1
+    },
+    "vocab::complements": {
+      "last_practiced": "2026-06-01",
+      "strength": 1.2
+    }
+  },
+  "state_transition_log": [
+    {
+      "topic": "vocab::effect",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::affect",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::except",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::accept",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::economic",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::economical",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::adapt",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::adopt",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::raises",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::rises",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::raise",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::rise",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::historic",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::historical",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::principle",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::principal",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::complement",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::compliment",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::compliments",
+      "from_state": "mastered",
+      "to_state": "fluent",
+      "reason": "作答正确，掌握度 0.60→0.89；掌握度达 0.89（≥0.85），判定学生已掌握该考点；状态 mastered→fluent",
+      "at": "2026-06-01"
+    },
+    {
+      "topic": "vocab::complements",
+      "from_state": "mastered",
+      "to_state": "novice",
+      "reason": "作答错误，掌握度 0.60→0.26；掌握度 0.26 低于 0.30，判定为初学者水平；状态 mastered→novice",
+      "at": "2026-06-01"
+    }
+  ],
+  "confidence": {
+    "overall": 0.36,
+    "by_domain": {}
+  },
+  "recent_performance": {
+    "window_size": 20,
+    "accuracy": 0.35,
+    "streak": -1,
+    "trend": -0.1,
+    "attempts": [
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": false
+      },
+      {
+        "domain": "",
+        "correct": true
+      },
+      {
+        "domain": "",
+        "correct": false
+      }
+    ]
+  },
+  "errors": {
+    "vocab::affect": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::except": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::economic": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::economical": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::adopt": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::raises": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::raise": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::rise": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::historical": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::principle": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::complement": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::compliment": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    },
+    "vocab::complements": {
+      "count": 1,
+      "last_seen": "2026-06-01"
+    }
+  },
+  "mastery": {
+    "pos_error": 0.5,
+    "non_finite": 0.5,
+    "purpose": 0.5,
+    "inference": 0.5,
+    "preposition": 0.5,
+    "clause": 0.5,
+    "reference": 0.5,
+    "collocation": 0.5,
+    "logic_relation": 0.5,
+    "vocabulary": 0.5,
+    "pos": 0.5,
+    "voice": 0.5,
+    "tense": 0.5,
+    "detail": 0.5,
+    "word_unknown": 0.5,
+    "collocation_error": 0.5,
+    "word_confusion": 0.5,
+    "word_sense": 0.5,
+    "article": 0.5,
+    "word_guess": 0.5,
+    "main_idea": 0.5,
+    "mood": 0.5,
+    "nonfinite": 0.5,
+    "tone": 0.5,
+    "agreement": 0.5,
+    "vocab::effect": 0.8865,
+    "vocab::affect": 0.2589,
+    "vocab::except": 0.2589,
+    "vocab::accept": 0.8865,
+    "vocab::economic": 0.2589,
+    "vocab::economical": 0.2589,
+    "vocab::adapt": 0.8865,
+    "vocab::adopt": 0.2589,
+    "vocab::raises": 0.2589,
+    "vocab::rises": 0.8865,
+    "vocab::raise": 0.2589,
+    "vocab::rise": 0.2589,
+    "vocab::historic": 0.8865,
+    "vocab::historical": 0.2589,
+    "vocab::principle": 0.2589,
+    "vocab::principal": 0.8865,
+    "vocab::complement": 0.2589,
+    "vocab::compliment": 0.2589,
+    "vocab::compliments": 0.8865,
+    "vocab::complements": 0.2589
+  }
+}
