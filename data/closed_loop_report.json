@@ -1,0 +1,332 @@
+{
+  "experiment": "W6-CL1 Goal Engine closed-loop: treatment vs control on selected high-value weakness",
+  "seed": 20260814,
+  "steps_per_student": 40,
+  "students": 12,
+  "mastery_target": 0.85,
+  "metric": "exam-weighted mastery gain on the Goal Engine's selected high-value weakness (T*)",
+  "nodes": 40,
+  "aggregate": {
+    "goal": {
+      "mean_gain_on_Tstar": 0.7492,
+      "mean_steps_to_master": 3.5,
+      "mean_ew_of_Tstar": 2.2
+    },
+    "random": {
+      "mean_gain_on_Tstar": 0.1577,
+      "mean_hits_on_Tstar": 0.6667
+    },
+    "fixed": {
+      "mean_gain_on_Tstar": 0.0,
+      "mean_hits_on_Tstar": 0.0
+    }
+  },
+  "rows": {
+    "goal": [
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2773,
+        "final_mastery": 1.0,
+        "gain": 0.7227,
+        "steps_to_master": 3,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.231,
+        "final_mastery": 1.0,
+        "gain": 0.769,
+        "steps_to_master": 4,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.22,
+        "final_mastery": 1.0,
+        "gain": 0.78,
+        "steps_to_master": 4,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.22,
+        "final_mastery": 1.0,
+        "gain": 0.78,
+        "steps_to_master": 4,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2638,
+        "final_mastery": 1.0,
+        "gain": 0.7362,
+        "steps_to_master": 3,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2838,
+        "final_mastery": 1.0,
+        "gain": 0.7162,
+        "steps_to_master": 3,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.29,
+        "final_mastery": 1.0,
+        "gain": 0.71,
+        "steps_to_master": 3,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2211,
+        "final_mastery": 1.0,
+        "gain": 0.7789,
+        "steps_to_master": 4,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2273,
+        "final_mastery": 1.0,
+        "gain": 0.7727,
+        "steps_to_master": 4,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2963,
+        "final_mastery": 1.0,
+        "gain": 0.7037,
+        "steps_to_master": 3,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2239,
+        "final_mastery": 1.0,
+        "gain": 0.7761,
+        "steps_to_master": 4,
+        "goal_driven": true
+      },
+      {
+        "t_star": "TP002",
+        "ew_star": 2.2,
+        "init_mastery": 0.2556,
+        "final_mastery": 1.0,
+        "gain": 0.7444,
+        "steps_to_master": 3,
+        "goal_driven": true
+      }
+    ],
+    "random": [
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.22,
+        "final_mastery": 0.842,
+        "gain": 0.622,
+        "hits_on_tstar": 3,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2887,
+        "final_mastery": 0.5521,
+        "gain": 0.2634,
+        "hits_on_tstar": 1,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2498,
+        "final_mastery": 0.5249,
+        "gain": 0.2751,
+        "hits_on_tstar": 1,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2897,
+        "final_mastery": 0.2897,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.22,
+        "final_mastery": 0.22,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2575,
+        "final_mastery": 0.2575,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2796,
+        "final_mastery": 0.2796,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2931,
+        "final_mastery": 0.2931,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.289,
+        "final_mastery": 0.289,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2441,
+        "final_mastery": 0.7146,
+        "gain": 0.4705,
+        "hits_on_tstar": 2,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2585,
+        "final_mastery": 0.2585,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2946,
+        "final_mastery": 0.5562,
+        "gain": 0.2616,
+        "hits_on_tstar": 1,
+        "goal_driven": false
+      }
+    ],
+    "fixed": [
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2561,
+        "final_mastery": 0.2561,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2679,
+        "final_mastery": 0.2679,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2432,
+        "final_mastery": 0.2432,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.22,
+        "final_mastery": 0.22,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2977,
+        "final_mastery": 0.2977,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2414,
+        "final_mastery": 0.2414,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2284,
+        "final_mastery": 0.2284,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2823,
+        "final_mastery": 0.2823,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2318,
+        "final_mastery": 0.2318,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2553,
+        "final_mastery": 0.2553,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2635,
+        "final_mastery": 0.2635,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      },
+      {
+        "t_star": "TP002",
+        "init_mastery": 0.2664,
+        "final_mastery": 0.2664,
+        "gain": 0.0,
+        "hits_on_tstar": 0,
+        "goal_driven": false
+      }
+    ]
+  }
+}

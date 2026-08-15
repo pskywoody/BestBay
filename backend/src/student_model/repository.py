@@ -1,14 +1,8 @@
 import json
 import os
-from dataclasses import asdict
 from typing import Dict, Optional
 
-from .models import StudentModel, KnowledgeState, CognitiveProfile, ErrorProfile
-from .history import AttemptHistory, AttemptRecord
-from .cognitive_memory import CognitiveHistory, TPCognitiveHistory
-from .misconception import MisconceptionMemory, Misconception
-# Phase 1.3.1 Learning Memory Layer（Raw Memory 唯一事实来源，绝对导入避免循环）
-from core.memory_projection import LearningMemory
+from .models import StudentModel
 
 # repository.py 位于 backend/src/student_model/，向上两级得到 backend/
 _HERE = os.path.dirname(os.path.abspath(__file__))
@@ -35,8 +29,11 @@ class StudentRepository:
         return self._from_dict(data)
 
     def save(self, model: StudentModel) -> None:
+        # MIG-02: canonical StudentModel is no longer a @dataclass, so serialize via
+        # its own to_dict() (covers A-world knowledge_state + memory layers AND
+        # B-world knowledge_mastery/error_history/forgetting_curve/confidence/recent_performance).
         with open(self._path(model.user_id), 'w', encoding='utf-8') as f:
-            json.dump(asdict(model), f, ensure_ascii=False, indent=2)
+            json.dump(model.to_dict(), f, ensure_ascii=False, indent=2)
 
     def exists(self, user_id: str) -> bool:
         return os.path.exists(self._path(user_id))
@@ -52,60 +49,6 @@ class StudentRepository:
 
     @staticmethod
     def _from_dict(data: Dict) -> StudentModel:
-        knowledge_state = {
-            k: KnowledgeState(**v)
-            for k, v in data.get('knowledge_state', {}).items()
-        }
-        # 向后兼容：旧画像可能没有三层记忆结构
-        attempt_history = AttemptHistory(
-            records=[
-                AttemptRecord(**r)
-                for r in data.get('attempt_history', {}).get('records', [])
-            ],
-            max_len=data.get('attempt_history', {}).get('max_len', 100),
-        )
-        cognitive_history = CognitiveHistory(
-            by_tp={
-                k: TPCognitiveHistory(
-                    tp_id=v.get('tp_id', k),
-                    attempts=v.get('attempts', 0),
-                    first_error=v.get('first_error'),
-                    last_error=v.get('last_error'),
-                    first_seen_at=v.get('first_seen_at'),
-                    last_seen_at=v.get('last_seen_at'),
-                    error_type_counts=v.get('error_type_counts', {}),
-                    correct_count=v.get('correct_count', 0),
-                    wrong_count=v.get('wrong_count', 0),
-                )
-                for k, v in data.get('cognitive_history', {}).get('by_tp', {}).items()
-            }
-        )
-        misconception_memory = MisconceptionMemory(
-            by_bug={
-                k: Misconception(
-                    bug_id=v.get('bug_id', k),
-                    name=v.get('name', ''),
-                    description=v.get('description', ''),
-                    frequency=v.get('frequency', 0),
-                    confidence=v.get('confidence', 0.0),
-                    first_seen=v.get('first_seen'),
-                    last_seen=v.get('last_seen'),
-                    tp_ids=list(v.get('tp_ids', [])),
-                )
-                for k, v in data.get('misconception_memory', {}).get('by_bug', {}).items()
-            }
-        )
-        return StudentModel(
-            user_id=data['user_id'],
-            knowledge_state=knowledge_state,
-            cognitive_profile=CognitiveProfile(**data.get('cognitive_profile', {})),
-            error_profile=ErrorProfile(**data.get('error_profile', {})),
-            behavior=data.get('behavior', {}),
-            attempt_history=attempt_history,
-            cognitive_history=cognitive_history,
-            misconception_memory=misconception_memory,
-            # Phase 1.3.1：从持久化的 {"events": [...]} 重建 Raw Memory
-            learning_memory=LearningMemory(events=data.get("learning_memory", {}).get("events", [])),
-            created_at=data.get('created_at', ''),
-            updated_at=data.get('updated_at', ''),
-        )
+        # MIG-02: canonical StudentModel owns its (de)serialization via from_dict/to_dict,
+        # covering both A-world (knowledge_state + memory layers) and B-world fields.
+        return StudentModel.from_dict(data)

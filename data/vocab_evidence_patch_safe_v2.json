@@ -1,0 +1,1926 @@
+{
+  "meta": {
+    "name": "vocab_evidence_patch_safe_v2",
+    "purpose": "READ-ONLY draft with FROZEN SCOPE. If future-approved, these fields can be SAFELY backfilled/restored. Not written to KG; no schema change; no formula change; no runtime; not committed.",
+    "scope_freeze": true,
+    "freeze_label": "R1",
+    "apply_owner": "parallel-D (later, after approval)",
+    "generated": "2026-08-11",
+    "author_role": "A (Checkpoint Owner / System Architect)",
+    "constraints": {
+      "kg_written": false,
+      "schema_changed": false,
+      "formula_changed": false,
+      "runtime_wired": false,
+      "committed": false
+    },
+    "rules": {
+      "P1_productive_evidence": "RESTORE existing productive evidence from collocation node; NOT assign/create productive value.",
+      "P0_exam_usage": "allow grammar_fill/reading/writing from mapped TP; FORBID cloze.",
+      "P2_frequency_inheritance": "DEFERRED — final boundary not yet decided.",
+      "frozen_23_anchor": [
+        "NO productive",
+        "NO cloze",
+        "NO synthetic evidence"
+      ]
+    },
+    "changes_from_v1": [
+      "P1 field renamed writing_value -> productive_evidence; action inherit -> restore; source cluster.writing_collocation -> collocation (semantic: restore existing evidence, not assign productive value).",
+      "P2 frequency_inheritance DEFERRED (boundary not finalized).",
+      "23 grammar-anchor words moved under frozen with explicit NO productive / NO cloze / NO synthetic evidence.",
+      "Scope frozen (R1): A produces draft only; parallel-D applies later."
+    ],
+    "count_discrepancy_note": {
+      "C_targets": {
+        "P1_words": 40,
+        "P0_incomplete": 21,
+        "frozen_cloze": 10,
+        "frozen_thin": 29
+      },
+      "canonical_data": {
+        "P1_words": 102,
+        "P0_total": 40,
+        "P0_incomplete": 16,
+        "frozen_cloze": 5,
+        "frozen_thin": 12
+      },
+      "note": "C's stated counts exceed canonical data. Scope is frozen; subset to C's approved 40 words on apply (rank 102 by exam_frequency/TP coverage)."
+    }
+  },
+  "p1_productive_evidence": [
+    {
+      "word": "absorb",
+      "cluster": "c0065",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "accept",
+      "cluster": "c0004",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "accompany",
+      "cluster": "c0066",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "accomplish",
+      "cluster": "c0067",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "accumulate",
+      "cluster": "c0068",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "accuse",
+      "cluster": "c0069",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "accustom",
+      "cluster": "c0070",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "achieve",
+      "cluster": "c0003",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "acknowledge",
+      "cluster": "c0071",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "acquire",
+      "cluster": "c0072",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "adapt",
+      "cluster": "c0041",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "adaptation",
+      "cluster": "c0073",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "address",
+      "cluster": "c0051",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "adequate",
+      "cluster": "c0074",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "adjust",
+      "cluster": "c0075",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "admire",
+      "cluster": "c0076",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "admit",
+      "cluster": "c0077",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "adopt",
+      "cluster": "c0042",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "advantage",
+      "cluster": "c0021",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "advise",
+      "cluster": "c0005",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "affect",
+      "cluster": "c0001",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "alcohol",
+      "cluster": "c0078",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "allow",
+      "cluster": "c0006",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "alternative",
+      "cluster": "c0079",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "ambition",
+      "cluster": "c0080",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "analyze",
+      "cluster": "c0081",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "ancient",
+      "cluster": "c0082",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "anxious",
+      "cluster": "c0083",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "apologize",
+      "cluster": "c0084",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "apparent",
+      "cluster": "c0085",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "appear",
+      "cluster": "c0007",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "appoint",
+      "cluster": "c0086",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "appreciate",
+      "cluster": "c0044",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "approach",
+      "cluster": "c0045",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "appropriate",
+      "cluster": "c0088",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "approve",
+      "cluster": "c0089",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "argue",
+      "cluster": "c0008",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "arise",
+      "cluster": "c0090",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "artificial",
+      "cluster": "c0091",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "assess",
+      "cluster": "c0092",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "assist",
+      "cluster": "c0046",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "associate",
+      "cluster": "c0093",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "assume",
+      "cluster": "c0047",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "astonish",
+      "cluster": "c0095",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "atmosphere",
+      "cluster": "c0048",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "attach",
+      "cluster": "c0096",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "attain",
+      "cluster": "c0097",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "attend",
+      "cluster": "c0002",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "attention",
+      "cluster": "c0022",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "attitude",
+      "cluster": "c0098",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "attract",
+      "cluster": "c0049",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "authentic",
+      "cluster": "c0100",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "automatic",
+      "cluster": "c0101",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "available",
+      "cluster": "c0050",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "avoid",
+      "cluster": "c0009",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "aware",
+      "cluster": "c0102",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "awful",
+      "cluster": "c0103",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "bad",
+      "cluster": "c0020",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "ban",
+      "cluster": "c0104",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "bare",
+      "cluster": "c0105",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "behavior",
+      "cluster": "c0023",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "believe",
+      "cluster": "c0010",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "careful",
+      "cluster": "c0013",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "chance",
+      "cluster": "c0024",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "clear",
+      "cluster": "c0018",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "conduct",
+      "cluster": "c0053",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "content",
+      "cluster": "c0057",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "contrast",
+      "cluster": "c0058",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "courage",
+      "cluster": "c0025",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "desert",
+      "cluster": "c0059",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "difference",
+      "cluster": "c0026",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "easy",
+      "cluster": "c0014",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "effect",
+      "cluster": "c0061",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "environment",
+      "cluster": "c0027",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "experience",
+      "cluster": "c0028",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "export",
+      "cluster": "c0060",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "good",
+      "cluster": "c0019",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "government",
+      "cluster": "c0029",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "happy",
+      "cluster": "c0016",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "knowledge",
+      "cluster": "c0030",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "language",
+      "cluster": "c0031",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "lay",
+      "cluster": "c0063",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "lie",
+      "cluster": "c0064",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "material",
+      "cluster": "c0032",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "method",
+      "cluster": "c0033",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "object",
+      "cluster": "c0055",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "opportunity",
+      "cluster": "c0034",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "present",
+      "cluster": "c0054",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "produce",
+      "cluster": "c0056",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "progress",
+      "cluster": "c0035",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "quick",
+      "cluster": "c0012",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "quiet",
+      "cluster": "c0062",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "quite",
+      "cluster": "c0110",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "real",
+      "cluster": "c0011",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "record",
+      "cluster": "c0052",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "research",
+      "cluster": "c0036",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "resource",
+      "cluster": "c0037",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "serious",
+      "cluster": "c0017",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "situation",
+      "cluster": "c0038",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "slow",
+      "cluster": "c0015",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "solution",
+      "cluster": "c0039",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    },
+    {
+      "word": "tradition",
+      "cluster": "c0040",
+      "patch": {
+        "productive_evidence": {
+          "source": "collocation",
+          "action": "restore",
+          "confidence": 1.0
+        }
+      },
+      "status": "frozen_scope"
+    }
+  ],
+  "p0_exam_usage": [
+    {
+      "tp": "TP001",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP002",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP003",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP004",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP005",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP006",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP007",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP008",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP009",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP010",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP011",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP012",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP013",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP014",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP015",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP016",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP017",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill"
+      ]
+    },
+    {
+      "tp": "TP018",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill"
+      ]
+    },
+    {
+      "tp": "TP019",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill"
+      ]
+    },
+    {
+      "tp": "TP020",
+      "exam_usage": {
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill"
+      ]
+    },
+    {
+      "tp": "TP021",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "reading"
+      ]
+    },
+    {
+      "tp": "TP022",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "reading"
+      ]
+    },
+    {
+      "tp": "TP023",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "reading"
+      ]
+    },
+    {
+      "tp": "TP024",
+      "exam_usage": {
+        "writing": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "reading"
+      ]
+    },
+    {
+      "tp": "TP025",
+      "exam_usage": {
+        "reading": 0.7
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP026",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP027",
+      "exam_usage": {
+        "reading": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "grammar_fill",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP028",
+      "exam_usage": {
+        "grammar_fill": 0.95
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "incomplete_backfill",
+      "missing_safe": [
+        "reading",
+        "writing"
+      ]
+    },
+    {
+      "tp": "TP029",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP030",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP031",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP032",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP033",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP034",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP035",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP036",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP037",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP038",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP039",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    },
+    {
+      "tp": "TP040",
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "source": "mapped_tp",
+      "action": "inherit",
+      "status": "complete_visibility",
+      "missing_safe": []
+    }
+  ],
+  "p2_frequency_inheritance": {
+    "status": "deferred",
+    "reason": "frequency inheritance final boundary not yet decided; excluded from this frozen scope"
+  },
+  "frozen": {
+    "grammar_anchor_23": {
+      "words": [
+        "afford",
+        "as soon as",
+        "consider",
+        "decide",
+        "enjoy",
+        "expect",
+        "finish",
+        "hope",
+        "if",
+        "mind",
+        "plan",
+        "practice",
+        "refuse",
+        "suggest",
+        "that",
+        "want",
+        "when",
+        "where",
+        "which",
+        "who",
+        "whom",
+        "why",
+        "wish"
+      ],
+      "rules": [
+        "NO productive",
+        "NO cloze",
+        "NO synthetic evidence"
+      ],
+      "reason": "23 grammar-anchor word evidence repair tracked separately in vocab_evidence_repair_spec.md; not in this patch"
+    },
+    "cloze_needs_expert_review": [
+      {
+        "tp": "TP017",
+        "key": "cloze",
+        "reason": "forbidden_by_C; productive/cloze excluded from patch; needs_expert_review"
+      },
+      {
+        "tp": "TP018",
+        "key": "cloze",
+        "reason": "forbidden_by_C; productive/cloze excluded from patch; needs_expert_review"
+      },
+      {
+        "tp": "TP019",
+        "key": "cloze",
+        "reason": "forbidden_by_C; productive/cloze excluded from patch; needs_expert_review"
+      },
+      {
+        "tp": "TP020",
+        "key": "cloze",
+        "reason": "forbidden_by_C; productive/cloze excluded from patch; needs_expert_review"
+      },
+      {
+        "tp": "TP025",
+        "key": "cloze",
+        "reason": "forbidden_by_C; productive/cloze excluded from patch; needs_expert_review"
+      }
+    ],
+    "thin_tp_unknown": [
+      {
+        "tp": "TP013",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP014",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP015",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP016",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP021",
+        "safe_present": [
+          "writing"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP022",
+        "safe_present": [
+          "writing"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP023",
+        "safe_present": [
+          "writing"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP024",
+        "safe_present": [
+          "writing"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP025",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP026",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP027",
+        "safe_present": [
+          "reading"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      },
+      {
+        "tp": "TP028",
+        "safe_present": [
+          "grammar_fill"
+        ],
+        "reason": "thin TP (<=1 safe exam_usage key); missing values UNKNOWN; do not infer"
+      }
+    ]
+  }
+}

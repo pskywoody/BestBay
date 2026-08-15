@@ -1,0 +1,276 @@
+{
+  "user_id": "vocab_wave1_demo",
+  "knowledge_state": {},
+  "cognitive_profile": {
+    "syntax_detection": 0.0,
+    "memory_retention": 0.0,
+    "reading_speed": 0.0,
+    "attention_control": 0.0
+  },
+  "error_profile": {
+    "rule_missing": 0.0,
+    "concept_confusion": 0.0,
+    "careless_error": 0.0
+  },
+  "behavior": {},
+  "attempt_history": {
+    "records": [],
+    "max_len": 100
+  },
+  "cognitive_history": {
+    "by_tp": {}
+  },
+  "misconception_memory": {
+    "by_bug": {}
+  },
+  "learning_memory": {
+    "events": []
+  },
+  "created_at": "2026-08-14T23:50:18.292110",
+  "updated_at": "2026-08-14T23:50:18.292141",
+  "knowledge_mastery": {
+    "word_sense": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "tense": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "purpose": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "mood": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "tone": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "vocabulary": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "voice": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_confusion": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "preposition": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "reference": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "non_finite": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "pos_error": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "pos": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "inference": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "collocation": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "clause": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "article": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_unknown": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "main_idea": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "collocation_error": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "detail": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "word_guess": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "logic_relation": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "nonfinite": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    },
+    "agreement": {
+      "mastery": 0.5,
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "first_seen": null,
+      "last_practiced": null
+    }
+  },
+  "domain_mastery": {},
+  "error_history": [],
+  "forgetting_curve": {},
+  "state_transition_log": [],
+  "confidence": {
+    "overall": 0.5,
+    "by_domain": {}
+  },
+  "recent_performance": {
+    "window_size": 20,
+    "accuracy": 0.0,
+    "streak": 0,
+    "trend": 0.0,
+    "attempts": []
+  },
+  "errors": {},
+  "mastery": {
+    "word_sense": 0.5,
+    "tense": 0.5,
+    "purpose": 0.5,
+    "mood": 0.5,
+    "tone": 0.5,
+    "vocabulary": 0.5,
+    "voice": 0.5,
+    "word_confusion": 0.5,
+    "preposition": 0.5,
+    "reference": 0.5,
+    "non_finite": 0.5,
+    "pos_error": 0.5,
+    "pos": 0.5,
+    "inference": 0.5,
+    "collocation": 0.5,
+    "clause": 0.5,
+    "article": 0.5,
+    "word_unknown": 0.5,
+    "main_idea": 0.5,
+    "collocation_error": 0.5,
+    "detail": 0.5,
+    "word_guess": 0.5,
+    "logic_relation": 0.5,
+    "nonfinite": 0.5,
+    "agreement": 0.5
+  }
+}
