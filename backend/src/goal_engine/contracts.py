@@ -211,21 +211,9 @@ class GoalSelector(Protocol):
 # ---------------------------------------------------------------------------
 # 参考评分模型（纯函数，对 kg 只读）
 # ---------------------------------------------------------------------------
-def _build_ai_conf_map(kg: KGReadable) -> Dict[tuple, float]:
-    """构建 {(tp, requires): confidence} 的 AI 生成边溯源表。
-
-    仅记录 AI 生成边（knowledge_graph_meta.json），供 epistemic discount 使用。
-    专家边不会出现在此表，默认权重 1.0。
-    """
-    m: Dict[tuple, float] = {}
-    for e in kg.get_generated_edges():
-        tp = e.get("tp")
-        req = e.get("requires")
-        if tp and req:
-            conf = float(e.get("confidence", 1.0))
-            key = (tp, req)
-            m[key] = min(m.get(key, conf), conf)
-    return m
+# NOTE: build_ai_conf_map now lives in goal_engine.common (single source of truth)
+# and is consumed here lazily inside score_candidate / reference_select to avoid a
+# module-level import cycle with the frozen contract layer.
 
 
 def _root_cause_signal(state: StudentState, tp: str) -> float:
@@ -310,7 +298,12 @@ def score_candidate(
         ai_map  : 预构建的 AI 生成边溯源表；缺省时即时构建
     """
     w = weights or DEFAULT_WEIGHTS
-    am = ai_map if ai_map is not None else _build_ai_conf_map(kg)
+    if ai_map is None:
+        from goal_engine.common import build_ai_conf_map
+
+        am = build_ai_conf_map(kg)
+    else:
+        am = ai_map
 
     s_rc = _root_cause_signal(state, tp)
     s_pr = _prereq_readiness(state, kg, tp, am)
@@ -363,67 +356,6 @@ def candidate_pool(state: StudentState, kg: KGReadable) -> List[str]:
     return [c for c in cands if c]
 
 
-def _decide_horizon_and_type(tp: str, mastery: float, transfer_potential: float):
-    """由掌握度与迁移潜力推导 goal_type 与 horizon。"""
-    if mastery < REMEDIATION_MAX_MASTERY:
-        return "remediation", "short_term"
-    if mastery <= REINFORCEMENT_MAX_MASTERY:
-        return "reinforcement", "mid_term"
-    # mastery > 0.8
-    if transfer_potential >= ADVANCEMENT_TRANSFER_FLOOR:
-        return "advancement", "long_term"
-    return "reinforcement", "mid_term"
-
-
-def _top_reasons(breakdown: ScoreBreakdown, weights: Dict[str, float]) -> List[str]:
-    """取贡献权重最高的前 2 个信号标签（可解释性）。"""
-    contrib = {
-        name: weights[name] * getattr(breakdown, f"{_sig_attr(name)}")
-        for name in weights
-    }
-    ranked = sorted(contrib.items(), key=lambda kv: kv[1], reverse=True)
-    return [name for name, val in ranked[:2] if val > 0.0]
-
-
-def _sig_attr(name: str) -> str:
-    return {
-        "root_cause": "root_cause_signal",
-        "prereq": "prereq_readiness",
-        "exam": "exam_weight",
-        "transfer": "transfer_potential",
-        "misconception": "misconception_alignment",
-    }[name]
-
-
-def _knowledge_path(kg: KGReadable, tp: str) -> List[str]:
-    """到 target 的 KG 前置依赖链（最底层前置在前，末尾为 target）。
-
-    仅表达**认知依赖拓扑**（哪些前置必须先掌握），不表达任何教学法/练习顺序。
-    用 get_prerequisites 递归收集全部前置，深度优先使基础前置排在前面，再拼接 target。
-    注意：这是 knowledge_path，不是 teaching intervention —— 编排练习顺序属于 intervention_plan。
-    """
-    return _collect_prereq_chain(kg, tp) + [tp]
-
-
-def _collect_prereq_chain(kg: KGReadable, tp: str) -> List[str]:
-    """递归收集 tp 的全部前置依赖，深度优先，返回去重链（深层在前）。
-
-    纯 KG 拓扑，不含教学法含义；最终面向学生的顺序由 intervention_plan 决定。
-    """
-    visited: set = set()
-    result: List[str] = []
-
-    def dfs(cur: str):
-        for p in kg.get_prerequisites(cur):
-            if p not in visited:
-                visited.add(p)
-                dfs(p)
-                result.append(p)
-
-    dfs(tp)
-    return result
-
-
 def reference_select(
     state: StudentState,
     kg: KGReadable,
@@ -433,12 +365,22 @@ def reference_select(
 ) -> Optional[GoalDecision]:
     """参考级 select：枚举候选 → 评分 → 取最高分 → 构建 GoalDecision。
 
-    这是「Goal scoring model」的参考实现，演示契约如何落地。
-    生产级 select()（融合实时 transfer_engine / misconception 信号、带 GoalState 持久化）
-    在 Phase 1.3.3 后续实现中替换本函数，但输入/输出契约不变。
+    这是「Goal scoring model」的参考实现 / 兼容适配器（compat adapter）。
+    决策装配逻辑全部委托 ``goal_engine.common`` 的共享参考实现，
+    以保证与生产级 ``CognitiveGoalSelector`` 共用单一真相源（详见
+    docs/goal_selector_contract_consolidation_plan.md）。签名与行为与此前
+    版本完全一致；生产级实现可在 Phase 1.3.3 后续阶段经 feature-flag 接管。
     """
+    from goal_engine.common import (
+        build_ai_conf_map,
+        build_knowledge_path,
+        compute_confidence_breakdown,
+        decide_goal_type_and_horizon,
+        top_reasons,
+    )
+
     w = weights or DEFAULT_WEIGHTS
-    ai_map = _build_ai_conf_map(kg)
+    ai_map = build_ai_conf_map(kg)
     cands = candidate_pool(state, kg)
     if not cands:
         return None
@@ -455,35 +397,19 @@ def reference_select(
     _, _, _, target, bd = scored[0]
 
     mastery = state.mastery.get(target, 0.0)
-    goal_type, horizon = _decide_horizon_and_type(target, mastery, bd.transfer_potential)
-    reasons = _top_reasons(bd, w)
-    path = _knowledge_path(kg, target)
-
-    # —— 参考级 confidence 三概念拆分（生产实现可替换为校准值）——
-    # knowledge_confidence: 所用 KG 边中专家边占比（AI 生成边越多/折扣越大越低）
-    requires = kg.get_prerequisites(target)
-    knowledge_conf = (
-        min((ai_map.get((target, p), 1.0) for p in requires), default=1.0)
-        if requires else 1.0
+    goal_type, horizon = decide_goal_type_and_horizon(
+        target, mastery, bd.transfer_potential
     )
-    # diagnosis_confidence: misconception 判定可信度；无命中时用根因/blame 作参考代理
-    mc_hits = [
-        float(m.get("confidence", 0.0))
-        for m in state.misconceptions
-        if target in (m.get("tp_ids") or [])
-    ]
-    diagnosis_conf = max(mc_hits) if mc_hits else (0.6 if target == state.root_cause_tp else 0.5)
+    reasons = top_reasons(bd, w)
+    path = build_knowledge_path(kg, target)
+    confidence_detail = compute_confidence_breakdown(state, kg, target, bd, ai_map)
 
     return GoalDecision(
         target_skill=target,
         knowledge_path=path,
         reason=reasons,
         confidence=bd.action_confidence,
-        confidence_detail=ConfidenceBreakdown(
-            knowledge_confidence=knowledge_conf,
-            diagnosis_confidence=diagnosis_conf,
-            action_confidence=bd.action_confidence,
-        ),
+        confidence_detail=confidence_detail,
         horizon=horizon,
         goal_type=goal_type,
         expected_impact=round(bd.weighted_sum * expected_impact_gain, 4),

@@ -1,0 +1,11 @@
+baseline,seed,n_iter,score_gain,mastered_frac,weak_remaining,goal_driven_targets,iters_to_half_mastery
+goal,0,40,0.0125,0.025,39,39,40
+goal,1,40,0.021,0.05,38,38,40
+goal,2,40,0.0125,0.025,39,39,40
+goal,3,40,0.021,0.05,38,38,40
+goal,4,40,0.0419,0.15,34,33,40
+random,0,40,-0.0007,0.325,27,0,40
+random,1,40,0.017,0.325,27,0,40
+random,2,40,-0.0308,0.225,31,0,40
+random,3,40,0.0785,0.375,25,0,40
+random,4,40,0.0815,0.45,22,0,40

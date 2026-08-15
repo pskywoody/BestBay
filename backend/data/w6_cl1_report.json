@@ -1,0 +1,179 @@
+{
+  "experiment": "W6-CL1 closed-loop MVP (Goal Engine -> next_action real drive)",
+  "n_skills": 40,
+  "n_iter": 40,
+  "n_seeds": 5,
+  "protocol": "Bernoulli(mastery) outcome sampling; real BKT update; real CognitiveGoalSelector (flag ON for A)",
+  "summary": {
+    "goal": {
+      "score_gain": {
+        "mean": 0.0218,
+        "ci95": [
+          0.0112,
+          0.0323
+        ]
+      },
+      "mastered_frac": {
+        "mean": 0.06,
+        "ci95": [
+          0.0146,
+          0.1054
+        ]
+      },
+      "iters_to_half_mastery": {
+        "mean": 40.0,
+        "ci95": [
+          40.0,
+          40.0
+        ]
+      },
+      "goal_driven_targets_total": 187
+    },
+    "random": {
+      "score_gain": {
+        "mean": 0.0291,
+        "ci95": [
+          -0.0143,
+          0.0725
+        ]
+      },
+      "mastered_frac": {
+        "mean": 0.34,
+        "ci95": [
+          0.268,
+          0.412
+        ]
+      },
+      "iters_to_half_mastery": {
+        "mean": 40.0,
+        "ci95": [
+          40.0,
+          40.0
+        ]
+      },
+      "goal_driven_targets_total": 0
+    }
+  },
+  "rows": [
+    {
+      "baseline": "goal",
+      "seed": 0,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.5125,
+      "score_gain": 0.0125,
+      "mastered_frac": 0.025,
+      "weak_remaining": 39,
+      "goal_driven_targets": 39,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "goal",
+      "seed": 1,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.521,
+      "score_gain": 0.021,
+      "mastered_frac": 0.05,
+      "weak_remaining": 38,
+      "goal_driven_targets": 38,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "goal",
+      "seed": 2,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.5125,
+      "score_gain": 0.0125,
+      "mastered_frac": 0.025,
+      "weak_remaining": 39,
+      "goal_driven_targets": 39,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "goal",
+      "seed": 3,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.521,
+      "score_gain": 0.021,
+      "mastered_frac": 0.05,
+      "weak_remaining": 38,
+      "goal_driven_targets": 38,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "goal",
+      "seed": 4,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.5419,
+      "score_gain": 0.0419,
+      "mastered_frac": 0.15,
+      "weak_remaining": 34,
+      "goal_driven_targets": 33,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "random",
+      "seed": 0,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.4993,
+      "score_gain": -0.0007,
+      "mastered_frac": 0.325,
+      "weak_remaining": 27,
+      "goal_driven_targets": 0,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "random",
+      "seed": 1,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.517,
+      "score_gain": 0.017,
+      "mastered_frac": 0.325,
+      "weak_remaining": 27,
+      "goal_driven_targets": 0,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "random",
+      "seed": 2,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.4692,
+      "score_gain": -0.0308,
+      "mastered_frac": 0.225,
+      "weak_remaining": 31,
+      "goal_driven_targets": 0,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "random",
+      "seed": 3,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.5785,
+      "score_gain": 0.0785,
+      "mastered_frac": 0.375,
+      "weak_remaining": 25,
+      "goal_driven_targets": 0,
+      "iters_to_half_mastery": 40
+    },
+    {
+      "baseline": "random",
+      "seed": 4,
+      "n_iter": 40,
+      "initial_avg_mastery": 0.5,
+      "final_avg_mastery": 0.5815,
+      "score_gain": 0.0815,
+      "mastered_frac": 0.45,
+      "weak_remaining": 22,
+      "goal_driven_targets": 0,
+      "iters_to_half_mastery": 40
+    }
+  ]
+}
