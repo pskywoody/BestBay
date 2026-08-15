@@ -1,0 +1,758 @@
+{
+  "meta": {
+    "version": "safe-patch-v1",
+    "generated": "2026-08-11T11:52:10",
+    "status": "DRAFT — NOT APPLIED",
+    "guard": "C (Guard/Auditor) approved scope (docs/vocab_evidence_repair_safety_review.md)",
+    "constraints": {
+      "no_kg_write": true,
+      "no_schema_change": true,
+      "no_formula_change": true,
+      "no_runtime_wiring": true,
+      "no_commit": true
+    },
+    "scope": {
+      "P1_writing_value": {
+        "words": 40,
+        "action": "inherit cluster.writing_collocation",
+        "confidence": 1.0
+      },
+      "P0_exam_usage_safe": {
+        "word_field_patches": 0,
+        "fields_approved_by_C": [
+          "grammar_fill",
+          "reading",
+          "writing"
+        ],
+        "forbidden": [
+          "cloze"
+        ],
+        "action_if_source_present": "inherit from mapped TP exam_usage",
+        "root_cause_of_zero": "All 21 incomplete exam_usage words map to TPs whose exam_usage lacks the missing subfield: the 11 grammar_fill-missing words map only to TP017-TP020 (exam_usage={reading:0.95,writing:0.7,cloze:0.55}, NO grammar_fill); the 10 cloze-missing words map to TP009/TP035/TP036 (NO cloze). No mapped TP carries the missing field, so zero safe inheritances exist. All 21 require needs_expert_review. (Corrects safety_review C3, which over-assumed 11 grammar_fill were inheritable.)",
+        "verified_against_canonical_data": true
+      },
+      "excluded": {
+        "grammar_anchor_writing_value_productive": 23,
+        "cloze_auto_fill": 10,
+        "thin_tp_stuffing": 29
+      }
+    }
+  },
+  "patches": [
+    {
+      "type": "writing_value",
+      "word": "knowledgeable",
+      "cluster_id": "c0030",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "have a good knowledge of"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "solve",
+      "cluster_id": "c0039",
+      "tp": [
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "find a solution"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "adoption",
+      "cluster_id": "c0042",
+      "tp": [
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "adopt a policy"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "product",
+      "cluster_id": "c0056",
+      "tp": [
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "produce goods"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "ancestor",
+      "cluster_id": "c0082",
+      "tp": [
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "in ancient times"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "anxiety",
+      "cluster_id": "c0083",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "be anxious about"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "attentive",
+      "cluster_id": "c0002",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "pay attention to"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "achievement",
+      "cluster_id": "c0003",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "achieve one's goal"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "achievable",
+      "cluster_id": "c0003",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "achieve one's goal"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "allowance",
+      "cluster_id": "c0006",
+      "tp": [
+        "TP005",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "allow sb to do"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "disallow",
+      "cluster_id": "c0006",
+      "tp": [
+        "TP005",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "allow sb to do"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "avoidance",
+      "cluster_id": "c0009",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020",
+        "TP036"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "avoid doing sth"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "avoidable",
+      "cluster_id": "c0009",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020",
+        "TP036"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "avoid doing sth"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "environmental",
+      "cluster_id": "c0027",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "protect the environment"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "environmentally",
+      "cluster_id": "c0027",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "protect the environment"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "bilingual",
+      "cluster_id": "c0031",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "mother language"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "situate",
+      "cluster_id": "c0038",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "in this situation"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "situated",
+      "cluster_id": "c0038",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "in this situation"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "attraction",
+      "cluster_id": "c0049",
+      "tp": [
+        "TP004",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "attract one's attention"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "attractive",
+      "cluster_id": "c0049",
+      "tp": [
+        "TP004",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "attract one's attention"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "argument",
+      "cluster_id": "c0008",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "argue with sb"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "arguable",
+      "cluster_id": "c0008",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "argue with sb"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "behavioral",
+      "cluster_id": "c0023",
+      "tp": [
+        "TP003",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "good behavior"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "governor",
+      "cluster_id": "c0029",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "local government"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "appreciation",
+      "cluster_id": "c0044",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "appreciate doing"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "appreciative",
+      "cluster_id": "c0044",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "appreciate doing"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "assumption",
+      "cluster_id": "c0047",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "assume responsibility"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "assumed",
+      "cluster_id": "c0047",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "assume responsibility"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "laid",
+      "cluster_id": "c0063",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "lay the table"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "layer",
+      "cluster_id": "c0063",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "lay the table"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "lain",
+      "cluster_id": "c0064",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "tell a lie"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "liar",
+      "cluster_id": "c0064",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "tell a lie"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "absorption",
+      "cluster_id": "c0065",
+      "tp": [
+        "TP005",
+        "TP017",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "be absorbed in"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "companion",
+      "cluster_id": "c0066",
+      "tp": [
+        "TP004",
+        "TP018"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "accompany sb"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "accomplishment",
+      "cluster_id": "c0067",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "accomplish a goal"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "accomplished",
+      "cluster_id": "c0067",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "accomplish a goal"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "accumulation",
+      "cluster_id": "c0068",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "accumulate experience"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "accumulative",
+      "cluster_id": "c0068",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "accumulate experience"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "acknowledgement",
+      "cluster_id": "c0071",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "acknowledge doing"
+        }
+      }
+    },
+    {
+      "type": "writing_value",
+      "word": "acknowledged",
+      "cluster_id": "c0071",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "patch": {
+        "writing_value": {
+          "source": "cluster.writing_collocation",
+          "action": "inherit",
+          "confidence": 1.0,
+          "evidence_value": "acknowledge doing"
+        }
+      }
+    }
+  ]
+}

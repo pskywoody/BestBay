@@ -1,0 +1,1523 @@
+{
+  "meta": {
+    "version": "pilot-2B",
+    "based_on": "docs/vocabulary_exam_priority_v1.md",
+    "formula": "Priority = frequency × exam_usage × transfer_scope × writing_value",
+    "selection": "S-top20 / A-mid20 / B-mid20 / C-10 (70 words)",
+    "source_instance": "backend/data/unified_kg.instance.v3.1.json",
+    "generated": "2026-08-11",
+    "note": "Calibration pilot — validate v1 formula, not full annotation. 730 model_inferred triggers still pending Expert Review."
+  },
+  "pilot": [
+    {
+      "word": "attend",
+      "cluster": "c0002",
+      "tp": [
+        "TP004",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "avoid",
+      "cluster": "c0009",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020",
+        "TP036"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "believe",
+      "cluster": "c0010",
+      "tp": [
+        "TP010",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "achieve",
+      "cluster": "c0003",
+      "tp": [
+        "TP005",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "attention",
+      "cluster": "c0022",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "allow",
+      "cluster": "c0006",
+      "tp": [
+        "TP005",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "environment",
+      "cluster": "c0027",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "government",
+      "cluster": "c0029",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "acknowledge",
+      "cluster": "c0071",
+      "tp": [
+        "TP005",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "language",
+      "cluster": "c0031",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "situation",
+      "cluster": "c0038",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "attract",
+      "cluster": "c0049",
+      "tp": [
+        "TP004",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "admit",
+      "cluster": "c0077",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "analyze",
+      "cluster": "c0081",
+      "tp": [
+        "TP005",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "apologize",
+      "cluster": "c0084",
+      "tp": [
+        "TP004",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.89,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "affect",
+      "cluster": "c0001",
+      "tp": [
+        "TP017",
+        "TP018",
+        "TP019"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.54,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "careful",
+      "cluster": "c0013",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.54,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "good",
+      "cluster": "c0019",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.54,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "advantage",
+      "cluster": "c0021",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.54,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "effect",
+      "cluster": "c0061",
+      "tp": [
+        "TP017",
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.54,
+      "band": "S",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "writing_collocation"
+      ]
+    },
+    {
+      "word": "knowledgeable",
+      "cluster": "c0030",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.129,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "confusion"
+      ]
+    },
+    {
+      "word": "solve",
+      "cluster": "c0039",
+      "tp": [
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.129,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "confusion"
+      ]
+    },
+    {
+      "word": "adoption",
+      "cluster": "c0042",
+      "tp": [
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.129,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "confusion"
+      ]
+    },
+    {
+      "word": "product",
+      "cluster": "c0056",
+      "tp": [
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.129,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "confusion"
+      ]
+    },
+    {
+      "word": "ancestor",
+      "cluster": "c0082",
+      "tp": [
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.129,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "confusion"
+      ]
+    },
+    {
+      "word": "anxiety",
+      "cluster": "c0083",
+      "tp": [
+        "TP017",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.129,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency",
+        "confusion"
+      ]
+    },
+    {
+      "word": "attentive",
+      "cluster": "c0002",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "achievement",
+      "cluster": "c0003",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "achievable",
+      "cluster": "c0003",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "allowance",
+      "cluster": "c0006",
+      "tp": [
+        "TP005",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "disallow",
+      "cluster": "c0006",
+      "tp": [
+        "TP005",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "avoidance",
+      "cluster": "c0009",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020",
+        "TP036"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "avoidable",
+      "cluster": "c0009",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020",
+        "TP036"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "environmental",
+      "cluster": "c0027",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "environmentally",
+      "cluster": "c0027",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "bilingual",
+      "cluster": "c0031",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "situate",
+      "cluster": "c0038",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "situated",
+      "cluster": "c0038",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "attraction",
+      "cluster": "c0049",
+      "tp": [
+        "TP004",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "attractive",
+      "cluster": "c0049",
+      "tp": [
+        "TP004",
+        "TP017",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 1.008,
+      "band": "A",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "argument",
+      "cluster": "c0008",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "arguable",
+      "cluster": "c0008",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "behavioral",
+      "cluster": "c0023",
+      "tp": [
+        "TP003",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "governor",
+      "cluster": "c0029",
+      "tp": [
+        "TP003",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "appreciation",
+      "cluster": "c0044",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "appreciative",
+      "cluster": "c0044",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP019",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "assumption",
+      "cluster": "c0047",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "assumed",
+      "cluster": "c0047",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "laid",
+      "cluster": "c0063",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "layer",
+      "cluster": "c0063",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "lain",
+      "cluster": "c0064",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "liar",
+      "cluster": "c0064",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "absorption",
+      "cluster": "c0065",
+      "tp": [
+        "TP005",
+        "TP017",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "companion",
+      "cluster": "c0066",
+      "tp": [
+        "TP004",
+        "TP018"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "accomplishment",
+      "cluster": "c0067",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "accomplished",
+      "cluster": "c0067",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "accumulation",
+      "cluster": "c0068",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "accumulative",
+      "cluster": "c0068",
+      "tp": [
+        "TP004",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "acknowledgement",
+      "cluster": "c0071",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "acknowledged",
+      "cluster": "c0071",
+      "tp": [
+        "TP005",
+        "TP018",
+        "TP020"
+      ],
+      "exam_usage": {
+        "cloze": 0.55,
+        "grammar_fill": 0.95,
+        "reading": 0.95,
+        "writing": 0.7
+      },
+      "priority": 0.605,
+      "band": "B",
+      "evidence": [
+        "trigger",
+        "exam_usage",
+        "frequency"
+      ]
+    },
+    {
+      "word": "afford",
+      "cluster": "g001_anchor",
+      "tp": [
+        "TP035"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "enjoy",
+      "cluster": "g002_anchor",
+      "tp": [
+        "TP036"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "mind",
+      "cluster": "g002_anchor",
+      "tp": [
+        "TP036"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "finish",
+      "cluster": "g002_anchor",
+      "tp": [
+        "TP036"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "practice",
+      "cluster": "g002_anchor",
+      "tp": [
+        "TP036"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "suggest",
+      "cluster": "g002_anchor",
+      "tp": [
+        "TP036"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "consider",
+      "cluster": "g002_anchor",
+      "tp": [
+        "TP036"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "who",
+      "cluster": "g003_anchor",
+      "tp": [
+        "TP009"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "whom",
+      "cluster": "g003_anchor",
+      "tp": [
+        "TP009"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    },
+    {
+      "word": "which",
+      "cluster": "g003_anchor",
+      "tp": [
+        "TP009"
+      ],
+      "exam_usage": {
+        "grammar_fill": 0.95,
+        "reading": 0.7,
+        "writing": 0.55
+      },
+      "priority": 0.287,
+      "band": "C",
+      "evidence": [
+        "trigger",
+        "exam_usage"
+      ]
+    }
+  ]
+}

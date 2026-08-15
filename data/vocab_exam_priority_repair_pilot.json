@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "version": "repair-pilot-2B.1",
+    "scope": "23 grammar-anchor trigger_words (g001-g006)",
+    "method": "cluster evidence inheritance — NO schema change, NO formula change",
+    "patch": {
+      "frequency": "unrated(0.35) -> inherited_from_tp (1.0, A): the mapped grammar TP is a high-frequency tested point",
+      "writing_value": "recognition_only(0.8) -> productive(1.5): these are writable verbs"
+    },
+    "purpose": "If we repair the evidence instead of changing the formula, does the ranking naturally recover?",
+    "before_bands": {
+      "C": 23
+    },
+    "after_bands": {
+      "S": 23
+    }
+  },
+  "repair": [
+    {
+      "word": "afford",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "as soon as",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP004"
+      ],
+      "anchor_cluster": "g005_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "consider",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP036"
+      ],
+      "anchor_cluster": "g002_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "decide",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "enjoy",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP036"
+      ],
+      "anchor_cluster": "g002_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "expect",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "finish",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP036"
+      ],
+      "anchor_cluster": "g002_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "hope",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "if",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP004"
+      ],
+      "anchor_cluster": "g005_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "mind",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP036"
+      ],
+      "anchor_cluster": "g002_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "plan",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "practice",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP036"
+      ],
+      "anchor_cluster": "g002_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "refuse",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "suggest",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP036"
+      ],
+      "anchor_cluster": "g002_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "that",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP009"
+      ],
+      "anchor_cluster": "g003_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "want",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP035"
+      ],
+      "anchor_cluster": "g001_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "when",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP004",
+        "TP009"
+      ],
+      "anchor_cluster": "g004_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "where",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP009"
+      ],
+      "anchor_cluster": "g004_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "which",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP009"
+      ],
+      "anchor_cluster": "g003_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "who",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP009"
+      ],
+      "anchor_cluster": "g003_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "whom",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP009"
+      ],
+      "anchor_cluster": "g003_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "why",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP009"
+      ],
+      "anchor_cluster": "g004_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    },
+    {
+      "word": "wish",
+      "old_priority": 0.287,
+      "old_band": "C",
+      "evidence_patch": {
+        "frequency": "inherited_from_tp",
+        "writing_value": "productive"
+      },
+      "tp": [
+        "TP008"
+      ],
+      "anchor_cluster": "g006_anchor",
+      "new_priority": 1.54,
+      "new_band": "S"
+    }
+  ]
+}
